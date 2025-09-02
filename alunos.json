@@ -1,0 +1,16 @@
+[
+  {
+    "naturalidade": "Ba",
+    "cpfResponsavel": 11122233344,
+    "nome": "leo",
+    "dataNascimento": "2014-05-01",
+    "endereco": {
+      "rua": "acm",
+      "bairro": "aaaaa",
+      "cep": 12345678,
+      "cidade": "asd",
+      "estado": "werdftg"
+    },
+    "cpf": 11223344455
+  }
+]

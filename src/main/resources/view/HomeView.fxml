@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/24.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.escola.raiodesol.controllerfx.HomeJavaFX"
+      spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Boas-vindas -->
+    <VBox spacing="10" styleClass="welcome-box">
+        <Label styleClass="welcome-title"
+               text="Bem-vindo(a) ao sistema de gestão da escola Raio de Sol!" />
+        <Label styleClass="welcome-subtitle"
+               text="“A educação é a arma mais poderosa que você pode usar para mudar o mundo.” – Nelson Mandela"
+               wrapText="true" />
+    </VBox>
+
+    <!-- Cards -->
+    <GridPane hgap="20" vgap="20">
+        <columnConstraints>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
+        </columnConstraints>
+
+        <VBox styleClass="card" GridPane.columnIndex="0">
+            <Label styleClass="card-icon" text="📚"/>
+            <Label styleClass="card-title" text="Total de Alunos"/>
+            <Label fx:id="totalAlunosCard" styleClass="card-value" text="0"/>
+        </VBox>
+
+        <VBox styleClass="card" GridPane.columnIndex="1">
+            <Label styleClass="card-icon" text="🏫"/>
+            <Label styleClass="card-title" text="Total de Turmas"/>
+            <Label fx:id="totalTurmasCard" styleClass="card-value" text="0"/>
+        </VBox>
+
+        <VBox styleClass="card" GridPane.columnIndex="2">
+            <Label styleClass="card-icon" text="👨‍🏫"/>
+            <Label styleClass="card-title" text="Professores Ativos"/>
+            <Label fx:id="totalProfessoresCard" styleClass="card-value" text="0"/>
+        </VBox>
+
+        <VBox styleClass="card" GridPane.columnIndex="3">
+            <Label styleClass="card-icon" text="👪"/>
+            <Label styleClass="card-title" text="Responsáveis Cadastrados"/>
+            <Label fx:id="totalResponsaveisCard" styleClass="card-value" text="0"/>
+        </VBox>
+    </GridPane>
+
+    <!-- Atividades recentes -->
+    <VBox spacing="10" styleClass="recent-box">
+        <Label styleClass="recent-title" text="Atividades Recentes"/>
+        <ListView fx:id="recentActivities"/>
+    </VBox>
+</VBox>

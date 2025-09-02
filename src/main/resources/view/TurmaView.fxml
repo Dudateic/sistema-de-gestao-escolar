@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="921.0" prefWidth="1067.0" spacing="10" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.escola.raiodesol.controllerfx.TurmaJavaFX">
+
+    <!-- Botões de Navegação -->
+    <HBox spacing="10">
+        <padding>
+            <Insets top="20" right="20" bottom="20" left="20"/>
+        </padding>
+        <Button maxHeight="80.0" maxWidth="130.0" onAction="#mostrarCadastro"
+                prefHeight="80.0" prefWidth="130.0" styleClass="btn-action" text="Cadastrar" />
+        <Button onAction="#mostrarAtualizacao" text="Atualizar"
+                styleClass="btn-action" prefWidth="130" prefHeight="80"/>
+        <Button onAction="#mostrarListar" text="Listar / Excluir"
+                styleClass="btn-action" prefWidth="150" prefHeight="80"/>
+    </HBox>
+
+    <!-- Área de Conteúdo -->
+    <StackPane fx:id="conteudoArea" prefHeight="660" prefWidth="700">
+
+        <!-- Cadastro de Turmas -->
+        <ScrollPane fx:id="mostrarCadastro" fitToWidth="true">
+            <VBox spacing="20">
+                <padding><Insets bottom="20" left="20" right="20" top="20" /></padding>
+                <VBox spacing="5" styleClass="header-box">
+                    <Label styleClass="header-title" text="Cadastro de Turmas" />
+                    <Label styleClass="header-subtitle" text="Preencha os dados da turma" />
+                </VBox>
+
+                <GridPane hgap="15" vgap="10">
+                    <Label text="Série:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="serieField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="Ano Letivo:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="anoField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="Professor:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                    <ComboBox fx:id="professorComboBox" prefHeight="35.0" prefWidth="501.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                    <Label text="Alunos Disponíveis:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                    <ComboBox fx:id="alunosDisponiveisBox" prefHeight="35.0" prefWidth="500.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                    <Label text="Alunos na Turma:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                    <ListView fx:id="listaAlunosSelecionados" prefHeight="150" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                    <HBox spacing="10" GridPane.columnIndex="1" GridPane.rowIndex="5">
+                        <Button maxHeight="30.0" maxWidth="250.0" minHeight="30.0" minWidth="250.0" onAction="#onAdicionarAluno" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Adicionar Aluno" />
+                        <Button maxHeight="30.0" maxWidth="250.0" minHeight="30.0" minWidth="200.0" onAction="#onRemoverAluno" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Remover Aluno" />
+                    </HBox>
+
+                    <HBox spacing="10" GridPane.columnIndex="1" GridPane.rowIndex="6">
+                        <Button maxWidth="260.0" minHeight="30.0" minWidth="200.0" onAction="#onSalvar" prefHeight="30.0" prefWidth="260.0" styleClass="btn-action" text="Salvar" />
+                        <Button maxHeight="30.0" maxWidth="250.0" minHeight="30.0" minWidth="200.0" onAction="#onLimpar" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Limpar" />
+                    </HBox>
+               <columnConstraints>
+                  <ColumnConstraints />
+                  <ColumnConstraints prefWidth="500.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints prefHeight="30.0" />
+                  <RowConstraints maxHeight="30.0" />
+                  <RowConstraints />
+                  <RowConstraints maxHeight="250.0" minHeight="30.0" prefHeight="30.0" />
+                  <RowConstraints maxHeight="250.0" minHeight="30.0" prefHeight="30.0" />
+               </rowConstraints>
+                </GridPane>
+            </VBox>
+        </ScrollPane>
+
+        <!-- Atualização de Turmas -->
+        <ScrollPane fx:id="mostrarAtualizacao" fitToWidth="true" managed="false" visible="false">
+        <VBox spacing="20">
+                <padding><Insets bottom="20" left="20" right="20" top="20" /></padding>
+                <VBox spacing="5" styleClass="header-box">
+                    <Label styleClass="header-title" text="Atualizar Turmas" />
+                    <Label styleClass="header-subtitle" text="Selecione uma turma para atualizar" />
+                </VBox>
+
+                <!-- Tabela de turmas para selecionar -->
+                <TableView fx:id="tabelaTurmasAtualizacao" prefHeight="200">
+                    <columns>
+                        <TableColumn fx:id="colSerieAtualizacao" prefWidth="150.0" text="Série" />
+                        <TableColumn fx:id="colAnoAtualizacao" prefWidth="150.0" text="Ano Letivo" />
+                        <TableColumn fx:id="colProfessorAtualizacao" prefWidth="200.0" text="Professor" />
+                        <TableColumn fx:id="colAlunosAtualizacao" prefWidth="150.0" text="Qtd Alunos" />
+                    </columns>
+                </TableView>
+
+                <!-- Grid de Atualização -->
+                <GridPane hgap="15" vgap="10">
+                    <Label text="Série:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="serieAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="Ano Letivo:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="anoAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="Professor:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                    <ComboBox fx:id="professorAtualizarComboBox" prefHeight="35.0" prefWidth="503.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                    <Label text="Alunos na Turma:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                    <ListView fx:id="listaAlunosAtualizacao" prefHeight="150" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                    <Label text="Adicionar Aluno:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                    <ComboBox fx:id="alunosDisponiveisAtualizacaoBox" prefHeight="35.0" prefWidth="502.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                    <HBox spacing="10" GridPane.columnIndex="1" GridPane.rowIndex="7">
+                       <Button maxHeight="30.0" maxWidth="250.0" minHeight="30.0" minWidth="30.0" onAction="#onAdicionarAlunoAtualizacao" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Adicionar" />
+                        <Button maxHeight="30.0" maxWidth="250.0" minHeight="30.0" minWidth="30.0" onAction="#atualizarTurma" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Atualizar" />
+                    </HBox>
+               <HBox GridPane.columnIndex="1" GridPane.rowIndex="8">
+                  <children>
+                          <Button maxHeight="30.0" maxWidth="250.0" minHeight="30.0" minWidth="30.0" onAction="#removerAlunoAtualizacao" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Remover Aluno" />
+                           <Button maxHeight="30.0" maxWidth="250.0" minHeight="30.0" minWidth="30.0" onAction="#limparCamposAtualizacao" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Limpar">
+                        <HBox.margin>
+                           <Insets left="10.0" />
+                        </HBox.margin>
+                     </Button>
+                  </children>
+               </HBox>
+               <columnConstraints>
+                  <ColumnConstraints />
+                  <ColumnConstraints prefWidth="500.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints prefHeight="30.0" />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints maxHeight="35.0" minHeight="35.0" prefHeight="35.0" />
+                  <RowConstraints maxHeight="0.0" minHeight="0.0" prefHeight="0.0" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                  <RowConstraints prefHeight="30.0" />
+                  <RowConstraints maxHeight="0.0" minHeight="0.0" prefHeight="0.0" />
+                  <RowConstraints maxHeight="30.0" minHeight="30.0" prefHeight="30.0" />
+               </rowConstraints>
+                </GridPane>
+            </VBox>
+        </ScrollPane>
+
+        <!-- Listar / Excluir Turmas -->
+        <ScrollPane fx:id="mostrarListar" fitToWidth="true" managed="false" visible="false">
+            <VBox spacing="20">
+                <padding><Insets bottom="20" left="20" right="20" top="20" /></padding>
+                <VBox spacing="5" styleClass="header-box">
+                    <Label styleClass="header-title" text="Listar e Excluir Turmas" />
+                    <Label styleClass="header-subtitle" text="Visualize, busque ou exclua turmas" />
+                </VBox>
+
+                <HBox spacing="10">
+                    <TextField fx:id="buscaListarField" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="30.0" prefHeight="30.0" prefWidth="250.0" promptText="Buscar por série ou ano" />
+                    <Button maxHeight="30.0" maxWidth="180.0" minHeight="30.0" minWidth="30.0" onAction="#onBuscar" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Buscar" />
+                </HBox>
+
+                <TableView fx:id="tabelaListarTurmas" prefHeight="250">
+                    <columns>
+                        <TableColumn fx:id="colSerieListar" text="Série" />
+                        <TableColumn fx:id="colAnoListar" text="Ano Letivo" />
+                        <TableColumn fx:id="colProfessorListar" text="Professor" />
+                        <TableColumn fx:id="colAlunosListar" text="Qtd Alunos" />
+                    </columns>
+                </TableView>
+
+                <HBox spacing="10">
+                    <Button maxHeight="30.0" maxWidth="180.0" minHeight="30.0" minWidth="30.0" onAction="#onExcluirTurma" prefHeight="30.0" prefWidth="250.0" styleClass="btn-action" text="Excluir Selecionado" />
+                </HBox>
+            </VBox>
+        </ScrollPane>
+
+    </StackPane>
+</VBox>

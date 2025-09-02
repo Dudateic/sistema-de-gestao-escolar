@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="921.0" prefWidth="1067.0" spacing="10" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.escola.raiodesol.controllerfx.ResponsavelJavaFX">
+
+    <!-- Botões de navegação -->
+    <HBox spacing="10">
+        <padding>
+            <Insets bottom="20" left="20" right="20" top="20" />
+        </padding>
+        <Button onAction="#mostrarAtualizacao" styleClass="btn-action" text="Atualizar" />
+        <Button onAction="#mostrarListar" styleClass="btn-action" text="Listar / Excluir" />
+    </HBox>
+
+    <!-- Área de conteúdo -->
+    <StackPane fx:id="conteudoArea" prefHeight="660" prefWidth="700">
+
+        <!-- Atualizar -->
+        <ScrollPane fx:id="mostrarAtualizacao" fitToWidth="true" managed="true" visible="true">
+            <VBox spacing="20">
+                <padding>
+                    <Insets bottom="20" left="20" right="20" top="20" />
+                </padding>
+
+                <VBox maxHeight="2000.0" maxWidth="2000.0" spacing="5" styleClass="header-box">
+                    <Label styleClass="header-title" text="Atualizar Responsáveis" />
+                    <Label styleClass="header-subtitle" text="Selecione um responsável para atualizar os dados" />
+                </VBox>
+
+                <TableView fx:id="tabelaResponsaveis" maxHeight="2000.0" maxWidth="2000.0" prefHeight="200.0">
+                    <columns>
+                        <TableColumn fx:id="colNome" prefWidth="300.0" text="Nome" />
+                        <TableColumn fx:id="colCpf" prefWidth="200.0" text="CPF" />
+                        <TableColumn fx:id="colTelefone" prefWidth="200.0" text="Telefone" />
+                    </columns>
+                </TableView>
+
+                <GridPane hgap="15" vgap="10">
+                    <Label text="Nome:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="nomeAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="CPF:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="cpfAtualizarField" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="Telefone:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                    <TextField fx:id="telefoneAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                    <Label text="Nascimento:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                    <DatePicker fx:id="nascimentoAtualizarPicker" prefHeight="30.0" prefWidth="500.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                    <Label text="Rua:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                    <TextField fx:id="enderecoRuaAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                    <Label text="Bairro:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                    <TextField fx:id="enderecoBairroAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                    <Label text="CEP:" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+                    <TextField fx:id="enderecoCepAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+                    <Label text="Cidade:" GridPane.columnIndex="0" GridPane.rowIndex="7" />
+                    <TextField fx:id="enderecoCidadeAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+
+                    <Label text="Estado:" GridPane.columnIndex="0" GridPane.rowIndex="8" />
+                    <TextField fx:id="enderecoEstadoAtualizarField" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+
+                    <HBox spacing="10" GridPane.columnIndex="1" GridPane.rowIndex="9">
+                        <Button maxHeight="30.0" maxWidth="500.0" onAction="#atualizarResponsavel" prefHeight="500.0" prefWidth="500.0" styleClass="btn-action" text="Atualizar" />
+                        <Button maxHeight="30.0" maxWidth="500.0" onAction="#limparCamposAtualizacao" prefHeight="500.0" prefWidth="500.0" styleClass="btn-action" text="Limpar" />
+                    </HBox>
+               <columnConstraints>
+                  <ColumnConstraints />
+                  <ColumnConstraints maxWidth="500.0" minWidth="30.0" prefWidth="500.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints maxHeight="30.0" />
+               </rowConstraints>
+                </GridPane>
+            </VBox>
+        </ScrollPane>
+
+        <!-- Listar / Excluir -->
+        <ScrollPane fx:id="mostrarListar" fitToWidth="true" managed="false" visible="false">
+            <VBox spacing="20">
+                <padding>
+                    <Insets bottom="20" left="20" right="20" top="20" />
+                </padding>
+
+                <VBox spacing="5" styleClass="header-box">
+                    <Label styleClass="header-title" text="Listar e Excluir Responsáveis" />
+                    <Label styleClass="header-subtitle" text="Visualize, busque ou exclua responsáveis cadastrados" />
+                </VBox>
+
+                <HBox spacing="10">
+                    <TextField fx:id="buscaListarField" maxHeight="30.0" maxWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Buscar por nome ou CPF" />
+                    <Button maxHeight="30.0" onAction="#buscarAction" prefHeight="30.0" prefWidth="100.0" styleClass="btn-action" text="Buscar" />
+                    <Button maxHeight="30.0" maxWidth="100.0" onAction="#limparCamposListagem" prefHeight="30.0" styleClass="btn-action" text="Limpar" />
+                </HBox>
+
+                <TableView fx:id="tabelaListarResponsaveis" prefHeight="250">
+                    <columns>
+                        <TableColumn fx:id="colNomeListar" prefWidth="300.0" text="Nome" />
+                        <TableColumn fx:id="colCpfListar" prefWidth="150.0" text="CPF" />
+                        <TableColumn fx:id="colTelefoneListar" prefWidth="150.0" text="Telefone" />
+                    </columns>
+                </TableView>
+
+                <HBox spacing="10">
+                    <Button maxHeight="30.0" maxWidth="200.0" onAction="#deletarSelecionado" prefHeight="30.0" styleClass="btn-action" text="Excluir Selecionado" />
+                </HBox>
+            </VBox>
+        </ScrollPane>
+
+    </StackPane>
+</VBox>

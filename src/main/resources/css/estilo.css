@@ -1,0 +1,485 @@
+/* ================= Sidebar ================= */
+.sidebar {
+    -fx-background-color: #2e402f; /* fundo da sidebar */
+    -fx-padding: 20 10;
+    -fx-spacing: 10;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.sidebar-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e6f0e6;
+    -fx-alignment: center;
+    -fx-padding: 0 0 15 0;
+}
+
+/* ================= Botão Início ================= */
+#btnInicio {
+    -fx-background-color: #3d5240;   /* mesma cor do botão Alunos */
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 45px;
+    -fx-pref-width: 200px;
+    -fx-alignment: center-left;
+    -fx-padding: 10 0 10 25;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
+    -fx-transition: all 0.3s ease;
+}
+.table-view {
+    -fx-background-color: white; /* fundo da tabela */
+    -fx-border-color: #ccc;      /* borda da tabela */
+    -fx-border-width: 1px;
+    -fx-table-cell-border-color: #ddd; /* borda das células */
+}
+.table-view .column-header-background {
+    -fx-background-color: #f0f0f0; /* fundo do cabeçalho */
+}
+.table-view .scroll-pane {
+    -fx-background: white; /* fundo do scroll */
+}
+#btnInicio:hover {
+    -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+/* Deixa o ScrollPane transparente */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* Também deixa a área interna (viewport) transparente */
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Opcional: mostra barras só quando necessário */
+.scroll-pane {
+    -fx-hbar-policy: as-needed;
+    -fx-vbar-policy: as-needed;
+}
+/* ================= Seções Sidebar ================= */
+.sidebar-titled {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 5 0;
+}
+
+.sidebar-titled > .title {
+    -fx-background-color: #3d5240;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-padding: 10 0 10 15;
+    -fx-alignment: center-left;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
+    -fx-transition: all 0.3s ease;
+}
+
+.sidebar-titled > .title:hover,
+.sidebar-titled:expanded > .title {
+    -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* ================= Botões internos das seções ================= */
+.sidebar-titled .content {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-spacing: 5;
+    -fx-alignment: center-left;
+}
+
+.sidebar-titled .content .sidebar-button {
+    -fx-background-color: #3d5240;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 45px;
+    -fx-pref-width: 200px;
+    -fx-alignment: center-left;
+    -fx-padding: 10 0 10 25;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
+    -fx-transition: all 0.3s ease;
+}
+
+.sidebar-titled .content .sidebar-button:hover {
+    -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* ================= Botão Logout ================= */
+.logout-button {
+    -fx-background-color: #243126;
+    -fx-text-fill: #f1f1f1;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 45px;
+    -fx-pref-width: 200px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.logout-button:hover {
+    -fx-background-color: linear-gradient(to right, #3d5240, #4a6650);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* ================= Conteúdo ================= */
+.content {
+    -fx-background-color: #f4f6f3;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ================= Boas-vindas ================= */
+.welcome-box {
+    -fx-background-color: #2e402f;
+    -fx-padding: 25;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 5);
+}
+
+.welcome-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.welcome-subtitle {
+    -fx-text-fill: #d9e2d1;
+    -fx-font-size: 14px;
+    -fx-font-weight: 400;
+    -fx-wrap-text: true;
+}
+
+/* ================= Cards ================= */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 20;
+    -fx-alignment: center;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 12, 0, 0, 6);
+    -fx-cursor: default;
+    -fx-transition: all 0.3s ease;
+}
+
+.card:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15, 0, 0, 8);
+}
+
+.card-icon {
+    -fx-font-size: 42px;
+}
+
+.card-title {
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-text-fill: #333333;
+    -fx-padding: 5 0 0 0;
+}
+
+.card-value {
+    -fx-font-size: 22px;
+    -fx-text-fill: #2e7d32;
+    -fx-font-weight: bold;
+    -fx-padding: 3 0 0 0;
+}
+
+/* ================= Recent Activities ================= */
+.recent-box {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+
+.recent-title {
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-text-fill: #333333;
+    -fx-padding: 0 0 10 0;
+}
+/* Botões padrão */
+.btn-action {
+    -fx-background-color: #3d5240;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 45px;
+    -fx-alignment: center;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5,0,0,2);
+    -fx-transition: all 0.3s ease;
+}
+
+.btn-action:hover {
+    -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* Campos de entrada */
+.text-field, .date-picker, .combo-box {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #3d5240;
+    -fx-padding: 5 10;
+}
+
+.text-field:focused, .date-picker:focused, .combo-box:focused {
+    -fx-border-color: #2e7d32;
+}
+.btn-action {
+    -fx-background-color: #2e402f;
+    -fx-text-fill: white;
+    -fx-background-radius: 15;
+    -fx-font-weight: bold;
+}
+/* Fundo geral */
+.root {
+    -fx-background-color: #f4f6f3;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* Cabeçalho */
+.header-box {
+    -fx-background-color: #2e402f;
+    -fx-background-radius: 20;
+    -fx-padding: 25;
+}
+
+.header-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-text-fill: #d9e2d1;
+    -fx-font-size: 14px;
+}
+
+/* Formulários */
+.form-grid {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5,0,0,1);
+}
+
+/* Botões */
+.btn-action {
+    -fx-background-color: #556b2f;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 8 15 8 15;
+}
+
+.btn-action:hover {
+    -fx-background-color: #6b8e23;
+}
+
+/* Tabela */
+.table-view {
+    -fx-background-radius: 15;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 15;
+}
+.root {
+    -fx-background-color: #f4f6f3;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+.header {
+    -fx-background-color: #2e402f;
+    -fx-background-radius: 15;
+    -fx-padding: 15;
+}
+
+.header-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-text-fill: #d9e2d1;
+    -fx-font-size: 14px;
+}
+
+.table {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #ccc;
+    -fx-border-width: 1;
+}
+
+.button {
+    -fx-background-color: #2e402f;
+    -fx-text-fill: #fff;
+    -fx-padding: 5 15 5 15;
+    -fx-background-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #3a523d;
+}
+
+/* Tabela */
+.table-view {
+    -fx-background-color: #f4f6f3;
+    -fx-background-radius: 15;
+}
+.table-view .column-header-background {
+    -fx-background-color: #3d5240;
+}
+/* ================= Sidebar ================= */
+.sidebar {
+    -fx-background-color: #2e402f;
+    -fx-padding: 20 10;
+    -fx-spacing: 10;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.sidebar-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e6f0e6;
+    -fx-alignment: center;
+    -fx-padding: 0 0 15 0;
+}
+
+.sidebar-button {
+    -fx-background-color: #3d5240;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 45px;
+    -fx-alignment: center-left;
+    -fx-padding: 10 0 10 25;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
+    -fx-transition: all 0.3s ease;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* ================= Root / Geral ================= */
+.root {
+    -fx-background-color: #f4f6f3;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-padding: 20;
+}
+
+/* ================= Card ================= */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 20;
+    -fx-alignment: center;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 12, 0, 0, 6);
+    -fx-transition: all 0.3s ease;
+}
+
+.card:hover {
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15, 0, 0, 8);
+}
+
+.title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e402f;
+}
+
+/* ================= Campos de entrada ================= */
+.text-field, .combo-box {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #3d5240;
+    -fx-padding: 5 10;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #2e7d32;
+}
+
+/* ================= Botões ================= */
+.btn-primary {
+    -fx-background-color: #2e7d32;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 8 15 8 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5,0,0,2);
+    -fx-transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #3a9b4f;
+}
+
+.btn-outline {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2e402f;
+    -fx-font-weight: bold;
+    -fx-border-color: #2e402f;
+    -fx-border-radius: 10;
+    -fx-padding: 8 15 8 15;
+    -fx-cursor: hand;
+}
+
+.btn-outline:hover {
+    -fx-background-color: #e6f0e6;
+}
+
+/* ================= ListView ================= */
+.list-view {
+    -fx-background-color: #f4f6f3;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #c8e6c9;
+}
+
+.table-view .column-header, .table-view  {
+    -fx-text-fill: white;
+}
+.table-view .column-header-background {
+    -fx-background-color: white;
+}
+.table-view .column-header, .table-view .column-header .label {
+    -fx-text-fill: black;
+}

@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="C:\Users\Maria\Documents\Semestre 3\Linguagem Java\SistemaRaioDeSol\src\main\java\com\escola\raiodesol" pattern="src:com.escola.raiodesol.application.*||test:com.escola.raiodesol.controller.*||src:com.escola.raiodesol.controllerfx.*||test:com.escola.raiodesol.model.*||test:com.escola.raiodesol.repository.*||test:com.escola.raiodesol.service.*" />
+</component>

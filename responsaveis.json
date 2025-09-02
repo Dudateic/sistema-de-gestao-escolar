@@ -1,0 +1,31 @@
+[
+  {
+    "Dependentes": [
+      {
+        "naturalidade": "Ba",
+        "cpfResponsavel": 12396385214,
+        "nome": "xxxxxxx",
+        "dataNascimento": "2005-12-10",
+        "endereco": {
+          "rua": "xxxx",
+          "bairro": "xxx",
+          "cep": 11,
+          "cidade": "xxxx",
+          "estado": "xxxxxx"
+        },
+        "cpf": 14785236985
+      }
+    ],
+    "telefone": 7599698475,
+    "nome": "axxx",
+    "dataNascimento": "2025-07-06",
+    "endereco": {
+      "rua": "xxxxxxx",
+      "bairro": "xxxxxxx",
+      "cep": 111111,
+      "cidade": "xxxxxxxx",
+      "estado": "xxxxxxxx"
+    },
+    "cpf": 12396385214
+  }
+]
