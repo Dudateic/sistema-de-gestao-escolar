@@ -39,6 +39,6 @@ Este sistema foi desenvolvido com o objetivo de proporcionar prática em:
 - 📂 Serialização e desserialização de objetos usando Gson para persistência  
 - ✅ Desenvolvimento de testes automatizados para garantir a qualidade do código  
 
-O projeto serve como base para o aprendizado e compreensão dos princípios fundamentais de engenharia de software.
+O projeto serve como base para o aprendizado e compreensão dos princípios fundamentais de POO.
 
 
