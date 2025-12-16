@@ -226,14 +226,13 @@
     -fx-background-color: #e6f0e6;
 }
 
-/* Campos de Texto e Inputs Básicos */
 .text-field, .combo-box, .date-picker {
-    -fx-background-color: white; /* Garante fundo branco nos inputs */
+    -fx-background-color: white;
     -fx-background-radius: 10;
     -fx-border-radius: 10;
     -fx-border-color: #3d5240;
     -fx-padding: 5 10;
-    -fx-text-fill: #333333; /* Texto escuro dentro dos campos */
+    -fx-text-fill: #333333;
 }
 
 .text-field:focused, .combo-box:focused, .date-picker:focused {
@@ -267,7 +266,6 @@
     -fx-background-color: transparent;
 }
 
-/* ListView Genérica (transparente, para o Dashboard) */
 .list-view {
     -fx-background-color: transparent;
     -fx-padding: 5;
@@ -294,19 +292,14 @@
     -fx-border-color: transparent;
 }
 
-/* ----------------------------------------------------------------- */
-/* CORREÇÕES DE TRANSPARÊNCIA (Adicionado para corrigir o bug)       */
-/* ----------------------------------------------------------------- */
-
-/* 1. Correção para a lista suspensa do COMBO BOX */
 .combo-box-popup .list-view {
-    -fx-background-color: white; /* Força fundo branco */
+    -fx-background-color: white;
     -fx-background-radius: 5;
     -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 8, 0, 0, 0);
 }
 
 .combo-box-popup .list-cell {
-    -fx-text-fill: #333333; /* Texto escuro */
+    -fx-text-fill: #333333;
     -fx-padding: 8 10;
     -fx-background-color: white;
 }
@@ -317,7 +310,6 @@
     -fx-text-fill: white;
 }
 
-/* 2. Correção para o DATE PICKER (Calendário) */
 .date-picker-popup {
     -fx-background-color: white;
     -fx-background-radius: 5;
@@ -325,7 +317,7 @@
 }
 
 .date-picker-popup .month-year-pane {
-    -fx-background-color: #2e402f; /* Cabeçalho verde */
+    -fx-background-color: #2e402f;
 }
 
 .date-picker-popup .month-year-pane .label {
@@ -347,75 +339,62 @@
 }
 
 .date-picker-popup .day-cell:selected {
-    -fx-background-color: #3a9b4f; /* Verde mais claro para seleção */
+    -fx-background-color: #3a9b4f;
     -fx-text-fill: white;
 }
 
-/* ================================================================= */
-/* CORREÇÃO DEFINITIVA DE TABELA E CORES                             */
-/* ================================================================= */
-
-/* 1. Força a tabela a ter um comportamento estável */
 .table-view {
     -fx-background-color: white;
-    -fx-base: white; /* Define a base de cor para branco */
+    -fx-base: white;
     -fx-control-inner-background: white;
     -fx-background-insets: 0;
     -fx-padding: 0;
 
-    /* Isso impede a tabela de ficar calculando altura e "pulando" */
     -fx-fixed-cell-size: 40px;
 
-    /* Garante bordas arredondadas e sutis */
     -fx-border-color: #cbd5e1;
     -fx-border-radius: 8px;
     -fx-background-radius: 8px;
 }
 
-/* 2. Cabeçalho da Tabela (Fundo Verde Escuro, Texto Branco) */
 .table-view .column-header-background {
-    -fx-background-color: #2e402f; /* Verde do tema */
-    -fx-background-radius: 8px 8px 0 0; /* Arredonda só em cima */
+    -fx-background-color: #2e402f;
+    -fx-background-radius: 8px 8px 0 0;
 }
 
 .table-view .column-header,
 .table-view .filler {
     -fx-background-color: transparent;
-    -fx-size: 45px; /* Altura fixa do cabeçalho */
+    -fx-size: 45px;
     -fx-border-width: 0 1px 0 0;
     -fx-border-color: rgba(255,255,255,0.1);
 }
 
 .table-view .column-header .label {
-    -fx-text-fill: white !important; /* Força texto BRANCO no cabeçalho */
+    -fx-text-fill: white !important;
     -fx-font-weight: bold;
     -fx-alignment: center-left;
 }
 
-/* 3. Linhas e Células (Fundo Branco, Texto PRETO) */
 .table-row-cell {
     -fx-background-color: white;
-    -fx-border-color: transparent transparent #f1f5f9 transparent; /* Linha divisória sutil */
+    -fx-border-color: transparent transparent #f1f5f9 transparent;
 }
 
-/* Cor alternada para facilitar leitura (Zebra styling) */
 .table-row-cell:odd {
     -fx-background-color: #f8fafc;
 }
 
-/* Quando passa o mouse */
 .table-row-cell:hover {
     -fx-background-color: #e2e8f0;
 }
 
-/* Quando selecionado */
 .table-row-cell:selected {
-    -fx-background-color: #3a9b4f; /* Verde seleção */
+    -fx-background-color: #3a9b4f;
     -fx-text-fill: white;
 }
 
-/* --- AQUI ESTÁ A CORREÇÃO DA FONTE --- */
-/* Força todo texto dentro das células (não selecionadas) a ser PRETO/CINZA */
+
 .table-cell {
     -fx-text-fill: #1e293b !important;
     -fx-alignment: center-left;
@@ -423,28 +402,24 @@
 }
 
 .table-row-cell:selected .table-cell {
-    -fx-text-fill: white !important; /* Branco apenas se selecionado */
+    -fx-text-fill: white !important;
 }
 
-/* Garante que se houver um Label dentro da célula, ele obedeça */
 .table-cell .label {
     -fx-text-fill: inherit;
 }
 
-/* Remove a barra de rolagem horizontal se não for necessária e ajusta a vertical */
 .table-view .scroll-bar:horizontal .track,
 .table-view .scroll-bar:horizontal .thumb {
     -fx-background-color: transparent;
     -fx-background-insets: 0;
 }
 
-/* 4. Inputs (Garante que o que você digita é preto) */
 .text-field, .text-area {
     -fx-text-fill: #1e293b !important;
     -fx-prompt-text-fill: #94a3b8;
 }
 
-/* --- Estilo do próprio botão do ComboBox (fechado) --- */
 .combo-box {
     -fx-background-color: white;
     -fx-border-color: #b0b0b0;
@@ -452,29 +427,26 @@
     -fx-background-radius: 5px;
 }
 
-/* Garante que o texto DO ITEM SELECIONADO (quando fechado) seja preto */
 .combo-box .list-cell,
 .combo-box .button-cell {
-    -fx-text-fill: black !important; /* Força cor preta */
+    -fx-text-fill: black !important;
     -fx-background-color: transparent;
     -fx-padding: 5 10;
 }
 
-/* --- Estilo da LISTA que abre (Popup) --- */
 .combo-box-popup .list-view {
-    -fx-background-color: white; /* Fundo branco sólido para a lista */
+    -fx-background-color: white;
     -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 8, 0, 0, 0);
 }
 
 .combo-box-popup .list-cell {
-    -fx-text-fill: black !important; /* Texto preto nas opções */
+    -fx-text-fill: black !important;
     -fx-background-color: white;
     -fx-padding: 8 10;
 }
 
-/* Cor quando passa o mouse por cima de um item na lista */
 .combo-box-popup .list-cell:filled:hover,
 .combo-box-popup .list-cell:filled:selected {
-    -fx-background-color: #e2e8f0; /* Cinza claro */
+    -fx-background-color: #e2e8f0;
     -fx-text-fill: black !important;
 }

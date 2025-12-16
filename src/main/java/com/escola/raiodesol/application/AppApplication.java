@@ -38,31 +38,18 @@ public class AppApplication extends Application {
     @Override
     public void start(Stage primaryStage) {
         try {
-            // Carrega o FXML principal da aplicação
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/SidebarView.fxml"));
             Parent root = loader.load();
-
-            // Cria a cena e aplica CSS
             Scene scene = new Scene(root);
             scene.getStylesheets().add(getClass().getResource("/css/estilo.css").toExternalForm());
 
-            // Configurações da janela
             primaryStage.setTitle("Gestão Escolar");
             primaryStage.setScene(scene);
-            primaryStage.setMaximized(true); // abre maximizada
+            primaryStage.setMaximized(true);
             primaryStage.show();
 
         } catch (Exception e) {
             e.printStackTrace();
         }
-    }
-
-    /**
-     * Método main que inicializa a aplicação JavaFX.
-     *
-     * @param args argumentos de linha de comando (não utilizados)
-     */
-    public static void main(String[] args) {
-        launch(args);
     }
 }
