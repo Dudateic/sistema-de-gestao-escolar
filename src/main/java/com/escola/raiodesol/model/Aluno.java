@@ -103,8 +103,5 @@ public class Aluno extends Usuario {
      *
      * @param cpfResponsavel Novo CPF do responsável
      */
-    public void setCpfResponsavel(Long cpfResponsavel) {
-        this.cpfResponsavel = cpfResponsavel;
-    }
 }
 

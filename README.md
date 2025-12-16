@@ -1,44 +1,62 @@
-# 🎓 Sistema de Gestão Escolar - Projeto Acadêmico em Java
+# 🏫 Sistema de Gestão Escolar – Raio de Sol
 
-## 📚 Descrição
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Gson](https://img.shields.io/badge/Gson-JSON-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge)
+![MVC](https://img.shields.io/badge/Arquitetura-MVC-orange?style=for-the-badge)
+![Singleton](https://img.shields.io/badge/Singleton-Padrão-blueviolet?style=for-the-badge)
+![Repository](https://img.shields.io/badge/Repository-Pattern-lightgrey?style=for-the-badge)
+![Java IDE](https://img.shields.io/badge/IDE-IntelliJ_Eclipse_NetBeans-blue?style=for-the-badge)
+![JSON](https://img.shields.io/badge/Formato-JSON-informational?style=for-the-badge)
 
-Este projeto consiste no desenvolvimento de uma aplicação em Java para gerenciamento básico de entidades relacionadas ao contexto escolar, como alunos, responsáveis, professores e turmas. O sistema permite operações de criação, leitura, atualização e exclusão (CRUD) para cada uma dessas entidades, promovendo a organização e o entendimento dos conceitos fundamentais de programação orientada a objetos e arquitetura de software.
+---
 
-A aplicação está organizada seguindo o padrão arquitetural **Model-View-Controller (MVC)**, garantindo a separação das responsabilidades entre as camadas de modelo, visão e controle. Para a persistência dos dados, utiliza-se a biblioteca **Gson** para serialização e desserialização de objetos Java para JSON, facilitando o armazenamento e recuperação das informações em arquivos. Além disso, o padrão **Singleton** é aplicado na camada de repositórios para garantir uma única instância responsável pelo gerenciamento dos dados em memória.
+## 📖 Descrição
+
+O **Sistema de Gestão Escolar Raio de Sol** é uma aplicação desenvolvida em **Java** destinada ao gerenciamento de entidades escolares, incluindo **alunos**, **responsáveis**, **professores** e **turmas**. A aplicação permite a execução de operações de **criação, leitura, atualização e exclusão (CRUD)**, promovendo organização e controle de informações, além de proporcionar aplicação prática de conceitos fundamentais de **Programação Orientada a Objetos (POO)** e **arquitetura de software**.
+
+O sistema adota o padrão **Model-View-Controller (MVC)**, assegurando a separação de responsabilidades entre a camada de dados (Model), a interface de usuário (View) e a lógica de controle (Controller). Para persistência de dados, utiliza a biblioteca **Gson**, permitindo a serialização e desserialização de objetos em formato **JSON**.
+
+Além disso, foram aplicados padrões de projeto como **Singleton**, **Repository Pattern** e **Template Method**, visando modularidade, manutenibilidade e escalabilidade do código.
 
 ---
 
 ## ⚙️ Funcionalidades
 
-- ✅ CRUD para Alunos, Responsáveis, Professores e Turmas  
-- 🔗 Associação entre as entidades (ex.: alunos vinculados a turmas e responsáveis)  
-- 🔍 Busca e manipulação dinâmica dos dados cadastrados  
-- 💾 Persistência dos dados em arquivos JSON usando Gson  
-- 🏗️ Arquitetura modular baseada em MVC para facilitar aprendizado e manutenção  
-- 🧪 Testes de unidade com JUnit para validação das funcionalidades principais  
+- ✅ **CRUD Completo:** gerenciamento de alunos, responsáveis, professores e turmas.  
+- 🔗 **Relacionamentos entre Entidades:** associação estruturada entre alunos e responsáveis, turmas e professores regentes.  
+- 🔍 **Busca Dinâmica:** manipulação eficiente de dados em memória utilizando **HashMap**.  
+- 💾 **Persistência em JSON:** armazenamento automático de dados em arquivos `.json` com **Gson**.  
+- 🛡️ **Tratamento de Exceções:** inicialização segura de objetos para evitar `NullPointerException`.  
+- 🏗️ **Arquitetura Modular:** código organizado para manutenção e escalabilidade.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-- 💻 Linguagem: Java 11+  
-- 📦 Biblioteca: Gson (para manipulação de JSON)  
-- 🏛️ Padrões de Projeto: MVC, Singleton  
-- 🧪 Testes: JUnit 5  
-- 🖥️ IDE Recomendada: IntelliJ IDEA, Eclipse, NetBeans  
+- **Linguagem:** Java 11+  
+- **Persistência:** [Google Gson](https://github.com/google/gson)  
+- **Padrões de Projeto:** MVC, Singleton, Repository Pattern, Template Method  
+- **IDE Recomendada:** IntelliJ IDEA  
 
 ---
 
-## 🎯 Objetivo Acadêmico
+## 🎯 Objetivos Acadêmicos
 
-Este sistema foi desenvolvido com o objetivo de proporcionar prática em:
+O projeto foi desenvolvido com os seguintes objetivos:  
 
-- 🧑‍💻 Programação Orientada a Objetos em Java  
-- 🏗️ Implementação do padrão MVC  
-- 🔐 Aplicação do padrão Singleton para gerenciamento de dados  
-- 📂 Serialização e desserialização de objetos usando Gson para persistência  
-- ✅ Desenvolvimento de testes automatizados para garantir a qualidade do código  
+- 🧑‍💻 Prática em **Programação Orientada a Objetos em Java**  
+- 🏗️ Implementação do **padrão arquitetural MVC**  
+- 🔐 Aplicação do padrão **Singleton** para gerenciamento de instâncias  
+- 📂 Serialização e desserialização de objetos utilizando **Gson** para persistência de dados  
 
-O projeto serve como base para o aprendizado e compreensão dos princípios fundamentais de POO.
+O projeto constitui uma base sólida para **aprendizado de POO, arquitetura de software e boas práticas de desenvolvimento**.
+
+---
+
+## 📝 Considerações Finais
+
+O **Sistema Raio de Sol** apresenta uma solução **modular, escalável e de fácil manutenção**, permitindo o gerenciamento eficiente das informações essenciais do ambiente escolar. Adicionalmente, o projeto oferece **experiência prática em POO, padrões de projeto e persistência de dados**, sendo adequado tanto para estudo acadêmico quanto para apresentação em portfólio profissional.
+
 
 

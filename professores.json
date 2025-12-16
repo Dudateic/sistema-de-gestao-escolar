@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "nome": "Professor Xavier",
+    "cpf": 10020030040,
+    "dataNascimento": "1975-05-20",
+    "formacao": "Matemática",
+    "salario": 4500.00,
+    "endereco": {
+      "rua": "Rua da Escola",
+      "bairro": "Educação",
+      "cep": 40000111,
+      "cidade": "Salvador",
+      "estado": "BA"
+    }
+  },
+  {
+    "nome": "Minerva McGonagall",
+    "cpf": 20030040050,
+    "dataNascimento": "1960-10-04",
+    "formacao": "Letras",
+    "salario": 5200.00,
+    "endereco": {
+      "rua": "Rua dos Livros",
+      "bairro": "Biblioteca",
+      "cep": 40000222,
+      "cidade": "Salvador",
+      "estado": "BA"
+    }
+  },
+  {
+    "nome": "Severus Snape",
+    "cpf": 30040050060,
+    "dataNascimento": "1980-01-09",
+    "formacao": "Química",
+    "salario": 4800.00,
+    "endereco": {
+      "rua": "Beco Diagonal",
+      "bairro": "Subsolo",
+      "cep": 40000333,
+      "cidade": "Salvador",
+      "estado": "BA"
+    }
+  }
+]

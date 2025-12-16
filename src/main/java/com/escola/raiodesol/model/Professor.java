@@ -73,14 +73,6 @@ public class Professor extends Responsavel {
         this.formacao = formacao;
     }
 
-    /**
-     * Retorna a turma em que o professor atua como regente.
-     *
-     * @return Turma regente
-     */
-    public Turma getTurmaRegente() {
-        return turmaRegente;
-    }
 
     /**
      * Define a turma em que o professor atua como regente.

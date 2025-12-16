@@ -87,16 +87,6 @@ public class ProfessorController {
     }
 
     /**
-     * Vincula uma turma ao professor como regente.
-     *
-     * @param professor professor que será regente
-     * @param turma turma a ser vinculada
-     */
-    public void vincularTurma(Professor professor, Turma turma) {
-        service.vincularTurma(professor, turma);
-    }
-
-    /**
      * Retorna a quantidade total de professores cadastrados.
      *
      * @return total de professores

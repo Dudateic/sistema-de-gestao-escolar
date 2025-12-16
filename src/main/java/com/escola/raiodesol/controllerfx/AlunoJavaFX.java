@@ -155,6 +155,9 @@ public class AlunoJavaFX {
     private void adicionarAlunoAction() {
         Aluno aluno = criarAlunoFromCampos();
         if (aluno != null) {
+            // --- LOG NA HOME ---
+            HomeJavaFX.registrarLog("Novo aluno matriculado: " + aluno.getNome());
+
             atualizarTabela();
             limparCampos();
             showAlert(Alert.AlertType.INFORMATION, "Sucesso", "Aluno cadastrado e vinculado!");
@@ -222,6 +225,7 @@ public class AlunoJavaFX {
         }
     }
 
+
     // ===================== Atualização =====================
     @FXML
     private void atualizarAlunoAction() {
@@ -242,6 +246,10 @@ public class AlunoJavaFX {
                 aluno.setEndereco(endereco);
 
                 alunoController.atualizarAluno(aluno, aluno.getTurmaAtual() != null ? aluno.getTurmaAtual().getSerie() : null);
+
+                // --- LOG NA HOME ---
+                HomeJavaFX.registrarLog("Dados do aluno atualizados: " + aluno.getNome());
+
                 atualizarTabela();
                 limparCampos();
                 showAlert(Alert.AlertType.INFORMATION, "Sucesso", "Aluno atualizado!");
@@ -290,6 +298,10 @@ public class AlunoJavaFX {
         if (selecionado != null) {
             Responsavel responsavel = responsavelController.buscarPorId(selecionado.getCpfResponsavel());
             alunoController.deletarAluno(selecionado.getCpf(), responsavel);
+
+            // --- LOG NA HOME ---
+            HomeJavaFX.registrarLog("Aluno excluído do sistema: " + selecionado.getNome());
+
             atualizarTabela();
             showAlert(Alert.AlertType.INFORMATION, "Sucesso", "Aluno excluído!");
         } else {

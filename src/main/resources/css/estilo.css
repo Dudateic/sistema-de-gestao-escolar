@@ -1,9 +1,14 @@
-/* ================= Sidebar ================= */
+.root {
+    -fx-background-color: #f4f6f3;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
 .sidebar {
-    -fx-background-color: #2e402f; /* fundo da sidebar */
+    -fx-background-color: #2e402f;
     -fx-padding: 20 10;
     -fx-spacing: 10;
-    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 .sidebar-title {
@@ -14,9 +19,8 @@
     -fx-padding: 0 0 15 0;
 }
 
-/* ================= Botão Início ================= */
-#btnInicio {
-    -fx-background-color: #3d5240;   /* mesma cor do botão Alunos */
+.sidebar-button, #btnInicio {
+    -fx-background-color: #3d5240;
     -fx-text-fill: #ffffff;
     -fx-font-size: 16px;
     -fx-font-weight: bold;
@@ -30,40 +34,13 @@
     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
     -fx-transition: all 0.3s ease;
 }
-.table-view {
-    -fx-background-color: white; /* fundo da tabela */
-    -fx-border-color: #ccc;      /* borda da tabela */
-    -fx-border-width: 1px;
-    -fx-table-cell-border-color: #ddd; /* borda das células */
-}
-.table-view .column-header-background {
-    -fx-background-color: #f0f0f0; /* fundo do cabeçalho */
-}
-.table-view .scroll-pane {
-    -fx-background: white; /* fundo do scroll */
-}
-#btnInicio:hover {
+
+.sidebar-button:hover, #btnInicio:hover {
     -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
     -fx-scale-x: 1.03;
     -fx-scale-y: 1.03;
 }
-/* Deixa o ScrollPane transparente */
-.scroll-pane {
-    -fx-background-color: transparent;
-    -fx-border-color: transparent;
-}
 
-/* Também deixa a área interna (viewport) transparente */
-.scroll-pane .viewport {
-    -fx-background-color: transparent;
-}
-
-/* Opcional: mostra barras só quando necessário */
-.scroll-pane {
-    -fx-hbar-policy: as-needed;
-    -fx-vbar-policy: as-needed;
-}
-/* ================= Seções Sidebar ================= */
 .sidebar-titled {
     -fx-background-color: transparent;
     -fx-border-color: transparent;
@@ -91,7 +68,6 @@
     -fx-scale-y: 1.03;
 }
 
-/* ================= Botões internos das seções ================= */
 .sidebar-titled .content {
     -fx-background-color: transparent;
     -fx-padding: 0;
@@ -101,18 +77,6 @@
 
 .sidebar-titled .content .sidebar-button {
     -fx-background-color: #3d5240;
-    -fx-text-fill: #ffffff;
-    -fx-font-size: 16px;
-    -fx-font-weight: bold;
-    -fx-pref-height: 45px;
-    -fx-pref-width: 200px;
-    -fx-alignment: center-left;
-    -fx-padding: 10 0 10 25;
-    -fx-border-radius: 12px;
-    -fx-background-radius: 12px;
-    -fx-cursor: hand;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
-    -fx-transition: all 0.3s ease;
 }
 
 .sidebar-titled .content .sidebar-button:hover {
@@ -121,7 +85,6 @@
     -fx-scale-y: 1.03;
 }
 
-/* ================= Botão Logout ================= */
 .logout-button {
     -fx-background-color: #243126;
     -fx-text-fill: #f1f1f1;
@@ -141,15 +104,29 @@
     -fx-scale-y: 1.03;
 }
 
-/* ================= Conteúdo ================= */
+.header-box, .header {
+    -fx-background-color: #2e402f;
+    -fx-background-radius: 15;
+    -fx-padding: 15 25;
+}
+
+.header-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-text-fill: #d9e2d1;
+    -fx-font-size: 14px;
+}
+
 .content {
     -fx-background-color: #f4f6f3;
     -fx-padding: 20;
     -fx-spacing: 15;
-    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
-/* ================= Boas-vindas ================= */
 .welcome-box {
     -fx-background-color: #2e402f;
     -fx-padding: 25;
@@ -170,15 +147,14 @@
     -fx-wrap-text: true;
 }
 
-/* ================= Cards ================= */
 .card {
     -fx-background-color: #ffffff;
     -fx-background-radius: 20;
     -fx-alignment: center;
     -fx-padding: 25;
     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 12, 0, 0, 6);
-    -fx-cursor: default;
     -fx-transition: all 0.3s ease;
+    -fx-cursor: default;
 }
 
 .card:hover {
@@ -205,7 +181,6 @@
     -fx-padding: 3 0 0 0;
 }
 
-/* ================= Recent Activities ================= */
 .recent-box {
     -fx-background-color: #ffffff;
     -fx-background-radius: 15;
@@ -219,237 +194,22 @@
     -fx-text-fill: #333333;
     -fx-padding: 0 0 10 0;
 }
-/* Botões padrão */
-.btn-action {
-    -fx-background-color: #3d5240;
-    -fx-text-fill: #ffffff;
-    -fx-font-size: 16px;
+
+.btn-action, .btn-primary {
+    -fx-background-color: #2e402f;
+    -fx-text-fill: white;
     -fx-font-weight: bold;
-    -fx-pref-height: 45px;
-    -fx-alignment: center;
-    -fx-border-radius: 12px;
-    -fx-background-radius: 12px;
+    -fx-background-radius: 15;
+    -fx-padding: 8 15;
     -fx-cursor: hand;
     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5,0,0,2);
     -fx-transition: all 0.3s ease;
 }
 
-.btn-action:hover {
-    -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
-    -fx-scale-x: 1.03;
-    -fx-scale-y: 1.03;
-}
-
-/* Campos de entrada */
-.text-field, .date-picker, .combo-box {
-    -fx-background-radius: 10;
-    -fx-border-radius: 10;
-    -fx-border-color: #3d5240;
-    -fx-padding: 5 10;
-}
-
-.text-field:focused, .date-picker:focused, .combo-box:focused {
-    -fx-border-color: #2e7d32;
-}
-.btn-action {
-    -fx-background-color: #2e402f;
-    -fx-text-fill: white;
-    -fx-background-radius: 15;
-    -fx-font-weight: bold;
-}
-/* Fundo geral */
-.root {
-    -fx-background-color: #f4f6f3;
-    -fx-font-family: "Segoe UI", sans-serif;
-}
-
-/* Cabeçalho */
-.header-box {
-    -fx-background-color: #2e402f;
-    -fx-background-radius: 20;
-    -fx-padding: 25;
-}
-
-.header-title {
-    -fx-text-fill: #ffffff;
-    -fx-font-size: 20px;
-    -fx-font-weight: bold;
-}
-
-.header-subtitle {
-    -fx-text-fill: #d9e2d1;
-    -fx-font-size: 14px;
-}
-
-/* Formulários */
-.form-grid {
-    -fx-background-color: #ffffff;
-    -fx-background-radius: 15;
-    -fx-padding: 15;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5,0,0,1);
-}
-
-/* Botões */
-.btn-action {
-    -fx-background-color: #556b2f;
-    -fx-text-fill: #ffffff;
-    -fx-font-weight: bold;
-    -fx-background-radius: 10;
-    -fx-padding: 8 15 8 15;
-}
-
-.btn-action:hover {
-    -fx-background-color: #6b8e23;
-}
-
-/* Tabela */
-.table-view {
-    -fx-background-radius: 15;
-    -fx-background-color: #ffffff;
-    -fx-border-color: #cccccc;
-    -fx-border-radius: 15;
-}
-.root {
-    -fx-background-color: #f4f6f3;
-    -fx-padding: 20;
-    -fx-spacing: 15;
-}
-
-.header {
-    -fx-background-color: #2e402f;
-    -fx-background-radius: 15;
-    -fx-padding: 15;
-}
-
-.header-title {
-    -fx-text-fill: #ffffff;
-    -fx-font-size: 20px;
-    -fx-font-weight: bold;
-}
-
-.header-subtitle {
-    -fx-text-fill: #d9e2d1;
-    -fx-font-size: 14px;
-}
-
-.table {
-    -fx-background-radius: 10;
-    -fx-border-radius: 10;
-    -fx-border-color: #ccc;
-    -fx-border-width: 1;
-}
-
-.button {
-    -fx-background-color: #2e402f;
-    -fx-text-fill: #fff;
-    -fx-padding: 5 15 5 15;
-    -fx-background-radius: 5;
-}
-
-.button:hover {
-    -fx-background-color: #3a523d;
-}
-
-/* Tabela */
-.table-view {
-    -fx-background-color: #f4f6f3;
-    -fx-background-radius: 15;
-}
-.table-view .column-header-background {
-    -fx-background-color: #3d5240;
-}
-/* ================= Sidebar ================= */
-.sidebar {
-    -fx-background-color: #2e402f;
-    -fx-padding: 20 10;
-    -fx-spacing: 10;
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
-}
-
-.sidebar-title {
-    -fx-font-size: 22px;
-    -fx-font-weight: bold;
-    -fx-text-fill: #e6f0e6;
-    -fx-alignment: center;
-    -fx-padding: 0 0 15 0;
-}
-
-.sidebar-button {
-    -fx-background-color: #3d5240;
-    -fx-text-fill: #ffffff;
-    -fx-font-size: 16px;
-    -fx-font-weight: bold;
-    -fx-pref-height: 45px;
-    -fx-alignment: center-left;
-    -fx-padding: 10 0 10 25;
-    -fx-border-radius: 12px;
-    -fx-background-radius: 12px;
-    -fx-cursor: hand;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
-    -fx-transition: all 0.3s ease;
-}
-
-.sidebar-button:hover {
-    -fx-background-color: linear-gradient(to right, #4a6650, #3d5240);
-    -fx-scale-x: 1.03;
-    -fx-scale-y: 1.03;
-}
-
-/* ================= Root / Geral ================= */
-.root {
-    -fx-background-color: #f4f6f3;
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
-    -fx-padding: 20;
-}
-
-/* ================= Card ================= */
-.card {
-    -fx-background-color: #ffffff;
-    -fx-background-radius: 20;
-    -fx-alignment: center;
-    -fx-padding: 25;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 12, 0, 0, 6);
-    -fx-transition: all 0.3s ease;
-}
-
-.card:hover {
-    -fx-scale-x: 1.03;
-    -fx-scale-y: 1.03;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15, 0, 0, 8);
-}
-
-.title {
-    -fx-font-size: 20px;
-    -fx-font-weight: bold;
-    -fx-text-fill: #2e402f;
-}
-
-/* ================= Campos de entrada ================= */
-.text-field, .combo-box {
-    -fx-background-radius: 10;
-    -fx-border-radius: 10;
-    -fx-border-color: #3d5240;
-    -fx-padding: 5 10;
-}
-
-.text-field:focused, .combo-box:focused {
-    -fx-border-color: #2e7d32;
-}
-
-/* ================= Botões ================= */
-.btn-primary {
-    -fx-background-color: #2e7d32;
-    -fx-text-fill: white;
-    -fx-font-weight: bold;
-    -fx-background-radius: 10;
-    -fx-padding: 8 15 8 15;
-    -fx-cursor: hand;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5,0,0,2);
-    -fx-transition: all 0.3s ease;
-}
-
-.btn-primary:hover {
+.btn-action:hover, .btn-primary:hover {
     -fx-background-color: #3a9b4f;
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
 }
 
 .btn-outline {
@@ -458,7 +218,7 @@
     -fx-font-weight: bold;
     -fx-border-color: #2e402f;
     -fx-border-radius: 10;
-    -fx-padding: 8 15 8 15;
+    -fx-padding: 8 15;
     -fx-cursor: hand;
 }
 
@@ -466,20 +226,255 @@
     -fx-background-color: #e6f0e6;
 }
 
-/* ================= ListView ================= */
-.list-view {
-    -fx-background-color: #f4f6f3;
+/* Campos de Texto e Inputs Básicos */
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: white; /* Garante fundo branco nos inputs */
     -fx-background-radius: 10;
     -fx-border-radius: 10;
-    -fx-border-color: #c8e6c9;
+    -fx-border-color: #3d5240;
+    -fx-padding: 5 10;
+    -fx-text-fill: #333333; /* Texto escuro dentro dos campos */
 }
 
-.table-view .column-header, .table-view  {
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: #2e7d32;
+    -fx-effect: dropshadow(three-pass-box, rgba(46, 125, 50, 0.2), 5, 0, 0, 0);
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 15;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #3d5240;
+}
+
+.table-view .column-header, .table-view .column-header .label {
     -fx-text-fill: white;
 }
-.table-view .column-header-background {
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-hbar-policy: as-needed;
+    -fx-vbar-policy: as-needed;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ListView Genérica (transparente, para o Dashboard) */
+.list-view {
+    -fx-background-color: transparent;
+    -fx-padding: 5;
+}
+
+.list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #555555;
+    -fx-padding: 8 10;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent transparent #f0f0f0 transparent;
+    -fx-border-width: 1;
+}
+
+.list-view .list-cell:filled:hover,
+.list-view .list-cell:filled:selected {
+    -fx-background-color: #f1f8f3;
+    -fx-text-fill: #2e402f;
+    -fx-background-radius: 5;
+}
+
+.list-view .list-cell:empty {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* ----------------------------------------------------------------- */
+/* CORREÇÕES DE TRANSPARÊNCIA (Adicionado para corrigir o bug)       */
+/* ----------------------------------------------------------------- */
+
+/* 1. Correção para a lista suspensa do COMBO BOX */
+.combo-box-popup .list-view {
+    -fx-background-color: white; /* Força fundo branco */
+    -fx-background-radius: 5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 8, 0, 0, 0);
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: #333333; /* Texto escuro */
+    -fx-padding: 8 10;
     -fx-background-color: white;
 }
-.table-view .column-header, .table-view .column-header .label {
-    -fx-text-fill: black;
+
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #2e402f; /* Verde tema */
+    -fx-text-fill: white;
+}
+
+/* 2. Correção para o DATE PICKER (Calendário) */
+.date-picker-popup {
+    -fx-background-color: white;
+    -fx-background-radius: 5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 8, 0, 0, 0);
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #2e402f; /* Cabeçalho verde */
+}
+
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: white;
+}
+
+.date-picker-popup .spinner .button .left-arrow,
+.date-picker-popup .spinner .button .right-arrow {
+    -fx-background-color: white; /* Setas brancas */
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #333333;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #e6f0e6;
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: #3a9b4f; /* Verde mais claro para seleção */
+    -fx-text-fill: white;
+}
+
+/* ================================================================= */
+/* CORREÇÃO DEFINITIVA DE TABELA E CORES                             */
+/* ================================================================= */
+
+/* 1. Força a tabela a ter um comportamento estável */
+.table-view {
+    -fx-background-color: white;
+    -fx-base: white; /* Define a base de cor para branco */
+    -fx-control-inner-background: white;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+
+    /* Isso impede a tabela de ficar calculando altura e "pulando" */
+    -fx-fixed-cell-size: 40px;
+
+    /* Garante bordas arredondadas e sutis */
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+/* 2. Cabeçalho da Tabela (Fundo Verde Escuro, Texto Branco) */
+.table-view .column-header-background {
+    -fx-background-color: #2e402f; /* Verde do tema */
+    -fx-background-radius: 8px 8px 0 0; /* Arredonda só em cima */
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 45px; /* Altura fixa do cabeçalho */
+    -fx-border-width: 0 1px 0 0;
+    -fx-border-color: rgba(255,255,255,0.1);
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white !important; /* Força texto BRANCO no cabeçalho */
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+}
+
+/* 3. Linhas e Células (Fundo Branco, Texto PRETO) */
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #f1f5f9 transparent; /* Linha divisória sutil */
+}
+
+/* Cor alternada para facilitar leitura (Zebra styling) */
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+/* Quando passa o mouse */
+.table-row-cell:hover {
+    -fx-background-color: #e2e8f0;
+}
+
+/* Quando selecionado */
+.table-row-cell:selected {
+    -fx-background-color: #3a9b4f; /* Verde seleção */
+    -fx-text-fill: white;
+}
+
+/* --- AQUI ESTÁ A CORREÇÃO DA FONTE --- */
+/* Força todo texto dentro das células (não selecionadas) a ser PRETO/CINZA */
+.table-cell {
+    -fx-text-fill: #1e293b !important;
+    -fx-alignment: center-left;
+    -fx-font-size: 14px;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white !important; /* Branco apenas se selecionado */
+}
+
+/* Garante que se houver um Label dentro da célula, ele obedeça */
+.table-cell .label {
+    -fx-text-fill: inherit;
+}
+
+/* Remove a barra de rolagem horizontal se não for necessária e ajusta a vertical */
+.table-view .scroll-bar:horizontal .track,
+.table-view .scroll-bar:horizontal .thumb {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+/* 4. Inputs (Garante que o que você digita é preto) */
+.text-field, .text-area {
+    -fx-text-fill: #1e293b !important;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+/* --- Estilo do próprio botão do ComboBox (fechado) --- */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #b0b0b0;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+/* Garante que o texto DO ITEM SELECIONADO (quando fechado) seja preto */
+.combo-box .list-cell,
+.combo-box .button-cell {
+    -fx-text-fill: black !important; /* Força cor preta */
+    -fx-background-color: transparent;
+    -fx-padding: 5 10;
+}
+
+/* --- Estilo da LISTA que abre (Popup) --- */
+.combo-box-popup .list-view {
+    -fx-background-color: white; /* Fundo branco sólido para a lista */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 8, 0, 0, 0);
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: black !important; /* Texto preto nas opções */
+    -fx-background-color: white;
+    -fx-padding: 8 10;
+}
+
+/* Cor quando passa o mouse por cima de um item na lista */
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #e2e8f0; /* Cinza claro */
+    -fx-text-fill: black !important;
 }

@@ -212,6 +212,9 @@ public class TurmaJavaFX {
 
         String resultado = turmaController.salvarTurma(turma, null);
         if (resultado.isEmpty()) {
+            // --- LOG NA HOME ---
+            HomeJavaFX.registrarLog("Nova turma criada: " + turma.getSerie());
+
             mostrarErro("Turma salva com sucesso!");
             atualizarTabela();
             onLimpar();
@@ -275,6 +278,9 @@ public class TurmaJavaFX {
 
             String resultado = turmaController.salvarTurma(turmaSelecionada, chaveAntigaTurma);
             if (resultado.isEmpty()) {
+                // --- LOG NA HOME ---
+                HomeJavaFX.registrarLog("Turma atualizada: " + turmaSelecionada.getSerie());
+
                 mostrarErro("Turma atualizada com sucesso!");
                 atualizarTabela();
             } else {
@@ -306,6 +312,10 @@ public class TurmaJavaFX {
         Turma selecionada = tabelaListarTurmas.getSelectionModel().getSelectedItem();
         if(selecionada != null) {
             turmaController.removerTurma(selecionada);
+
+            // --- LOG NA HOME ---
+            HomeJavaFX.registrarLog("Turma excluída: " + selecionada.getSerie());
+
             mostrarErro("Turma excluída com sucesso!");
             atualizarTabela();
         }

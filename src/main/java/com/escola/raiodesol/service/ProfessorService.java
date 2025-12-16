@@ -130,16 +130,6 @@ public class ProfessorService extends BaseService<Professor, Long> {
         repository.salvarNoArquivo();
     }
 
-    /**
-     * Vincula uma {@link Turma} como turma regente de um {@link Professor}.
-     *
-     * @param professor Professor a vincular
-     * @param turma Turma regente
-     */
-    public void vincularTurma(Professor professor, Turma turma) {
-        professor.setTurmaRegente(turma);
-        repository.salvarNoArquivo();
-    }
 
     /**
      * Conta o número de professores que possuem dependentes.

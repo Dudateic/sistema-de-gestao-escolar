@@ -1,31 +1,17 @@
 [
-  {
-    "Dependentes": [
-      {
-        "naturalidade": "Ba",
-        "cpfResponsavel": 12396385214,
-        "nome": "xxxxxxx",
-        "dataNascimento": "2005-12-10",
-        "endereco": {
-          "rua": "xxxx",
-          "bairro": "xxx",
-          "cep": 11,
-          "cidade": "xxxx",
-          "estado": "xxxxxx"
-        },
-        "cpf": 14785236985
-      }
-    ],
-    "telefone": 7599698475,
-    "nome": "axxx",
-    "dataNascimento": "2025-07-06",
-    "endereco": {
-      "rua": "xxxxxxx",
-      "bairro": "xxxxxxx",
-      "cep": 111111,
-      "cidade": "xxxxxxxx",
-      "estado": "xxxxxxxx"
-    },
-    "cpf": 12396385214
-  }
+  { "nome": "Lilian Potter", "cpf": 90000000001, "dataNascimento": "1980-01-30", "endereco": { "rua": "Rua dos Alfeneiros, 4", "bairro": "Little Whinging", "cep": 10000000, "cidade": "Surrey", "estado": "UK" } },
+  { "nome": "Molly Weasley", "cpf": 90000000002, "dataNascimento": "1970-10-30", "endereco": { "rua": "A Toca", "bairro": "Ottery", "cep": 10000001, "cidade": "Devon", "estado": "UK" } },
+  { "nome": "Joyce Byers", "cpf": 90000000003, "dataNascimento": "1970-03-22", "endereco": { "rua": "Rua Maple", "bairro": "Centro", "cep": 20000000, "cidade": "Hawkins", "estado": "IN" } },
+  { "nome": "Jim Hopper", "cpf": 90000000004, "dataNascimento": "1970-05-15", "endereco": { "rua": "Cabana da Floresta", "bairro": "Mirkwood", "cep": 20000001, "cidade": "Hawkins", "estado": "IN" } },
+  { "nome": "Gomez Addams", "cpf": 90000000005, "dataNascimento": "1970-10-10", "endereco": { "rua": "Cemetery Lane, 0001", "bairro": "Bruma", "cep": 30000000, "cidade": "Westfield", "estado": "NJ" } },
+  { "nome": "May Parker", "cpf": 90000000006, "dataNascimento": "1980-05-05", "endereco": { "rua": "Ingram Street", "bairro": "Queens", "cep": 40000000, "cidade": "Nova York", "estado": "NY" } },
+  { "nome": "Anakin Skywalker", "cpf": 90000000007, "dataNascimento": "1970-01-01", "endereco": { "rua": "Estrela da Morte", "bairro": "Setor 7", "cep": 50000000, "cidade": "Espaço", "estado": "GL" } },
+  { "nome": "Mufasa Lion", "cpf": 90000000008, "dataNascimento": "1985-07-15", "endereco": { "rua": "Pedra do Rei", "bairro": "Savana", "cep": 60000000, "cidade": "África", "estado": "AF" } },
+  { "nome": "Sally Jackson", "cpf": 90000000009, "dataNascimento": "1980-12-12", "endereco": { "rua": "Upper East Side", "bairro": "Manhattan", "cep": 40000001, "cidade": "Nova York", "estado": "NY" } },
+  { "nome": "Hakoda Water", "cpf": 90000000010, "dataNascimento": "1975-06-20", "endereco": { "rua": "Tribo da Água", "bairro": "Polo Sul", "cep": 70000000, "cidade": "Gelo", "estado": "AT" } },
+  { "nome": "Lucius Malfoy", "cpf": 90000000011, "dataNascimento": "1975-04-05", "endereco": { "rua": "Mansão Malfoy", "bairro": "Wiltshire", "cep": 10000002, "cidade": "UK", "estado": "UK" } },
+  { "nome": "Karen Wheeler", "cpf": 90000000012, "dataNascimento": "1975-01-01", "endereco": { "rua": "Rua Maple", "bairro": "Centro", "cep": 20000000, "cidade": "Hawkins", "estado": "IN" } },
+  { "nome": "Rio Morales", "cpf": 90000000013, "dataNascimento": "1982-10-10", "endereco": { "rua": "Brooklyn Heights", "bairro": "Brooklyn", "cep": 40000002, "cidade": "Nova York", "estado": "NY" } },
+  { "nome": "Bail Organa", "cpf": 90000000014, "dataNascimento": "1970-02-02", "endereco": { "rua": "Palácio Real", "bairro": "Alderaan", "cep": 50000001, "cidade": "Espaço", "estado": "GL" } },
+  { "nome": "Frigga Odin", "cpf": 90000000015, "dataNascimento": "1000-01-01", "endereco": { "rua": "Palácio Dourado", "bairro": "Asgard", "cep": 90000000, "cidade": "Asgard", "estado": "AS" } }
 ]

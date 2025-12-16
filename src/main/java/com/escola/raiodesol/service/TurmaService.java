@@ -44,20 +44,6 @@ public class TurmaService {
         }
     }
 
-    /**
-     * Cria e persiste uma nova {@link Turma}.
-     *
-     * @param turma Turma a ser criada
-     * @throws IllegalArgumentException se a turma já existir
-     */
-    public void criar(Turma turma) {
-        String chave = gerarChave(turma);
-        if (turmas.containsKey(chave)) {
-            throw new IllegalArgumentException("Turma já existe: " + chave);
-        }
-        turmas.put(chave, turma);
-        salvarOuAtualizar();
-    }
 
     /**
      * Salva ou atualiza uma turma com validação de campos obrigatórios e duplicidade.
@@ -133,23 +119,6 @@ public class TurmaService {
         return new ArrayList<>(turmas.values());
     }
 
-    /**
-     * Adiciona um aluno a uma turma.
-     * Remove o aluno de sua turma anterior, se existir.
-     *
-     * @param turma Turma de destino
-     * @param aluno Aluno a adicionar
-     */
-    public void addAluno(Turma turma, Aluno aluno) {
-        if (aluno.getTurmaAtual() != null) {
-            removerAluno(aluno.getTurmaAtual(), aluno);
-        }
-        if (!turma.getAlunos().contains(aluno)) {
-            turma.getAlunos().add(aluno);
-            aluno.setTurmaAtual(turma);
-        }
-        salvarOuAtualizar();
-    }
 
     /**
      * Remove um aluno de uma turma.
@@ -205,19 +174,6 @@ public class TurmaService {
         return listarTodos().stream()
                 .filter(t -> !t.equals(turmaAtual))
                 .anyMatch(t -> t.getAlunos().contains(aluno));
-    }
-
-    /**
-     * Verifica se um professor é regente em outra turma.
-     *
-     * @param professor Professor a verificar
-     * @param turmaAtual Turma atual do professor
-     * @return true se o professor já é regente em outra turma
-     */
-    public boolean existeProfessorEmOutraTurma(Professor professor, Turma turmaAtual) {
-        return listarTodos().stream()
-                .filter(t -> !t.equals(turmaAtual))
-                .anyMatch(t -> t.getProfessorRegente() != null && t.getProfessorRegente().equals(professor));
     }
 
     /**

@@ -88,15 +88,4 @@ public class TurmaController {
     public boolean alunoEmOutraTurma(Aluno aluno, Turma turmaAtual) {
         return service.alunoEmOutraTurma(aluno, turmaAtual);
     }
-
-    /**
-     * Verifica se um professor já é regente em outra turma diferente da atual.
-     *
-     * @param professor professor a ser verificado
-     * @param turmaAtual turma atual do professor
-     * @return true se o professor está em outra turma, false caso contrário
-     */
-    public boolean existeProfessorEmOutraTurma(Professor professor, Turma turmaAtual) {
-        return service.existeProfessorEmOutraTurma(professor, turmaAtual);
-    }
 }

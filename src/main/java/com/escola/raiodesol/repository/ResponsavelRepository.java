@@ -2,127 +2,79 @@ package com.escola.raiodesol.repository;
 
 import com.escola.raiodesol.model.Endereco;
 import com.escola.raiodesol.model.Responsavel;
-import com.google.gson.*;
 import com.google.gson.reflect.TypeToken;
-
-import java.io.FileReader;
-import java.io.FileWriter;
-import java.io.IOException;
-import java.lang.reflect.Type;
-import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
 import java.util.*;
 
 /**
- * Repositório em memória para {@link Responsavel} com persistência em arquivo JSON.
- * Implementa o padrão Singleton, garantindo uma única instância no sistema.
- * Fornece métodos para salvar e carregar responsáveis do arquivo e gerenciar
- * a lista em memória.
- *
- * <p>Exemplo de uso:</p>
- * <pre>
- * ResponsavelRepository repo = ResponsavelRepository.getInstance();
- * Map&lt;Long, Responsavel&gt; responsaveis = repo.getResponsavel();
- * repo.salvarNoArquivo();
- * </pre>
- *
- * @author Maria Eduarda
- * @version 1.0
- * @since 2025-09-01
+ * Repositório especializado para a entidade {@link Responsavel}.
+ * <p>
+ * Assim como o repositório de professores, esta classe gerencia a persistência
+ * dos responsáveis pelos alunos, garantindo a integridade dos dados (como a
+ * inicialização de endereços vazios) e mantendo um cache em memória.
+ * </p>
  */
-public class ResponsavelRepository {
+public class ResponsavelRepository extends AbstractJsonRepository<Responsavel> {
 
-    /** Instância única do repositório (Singleton). */
-    private static final ResponsavelRepository instancia = new ResponsavelRepository();
+    /** Instância única (Singleton) do repositório. */
+    private static final ResponsavelRepository instance = new ResponsavelRepository();
 
-    /** Mapa de responsáveis em memória, indexado pelo CPF. */
-    private final Map<Long, Responsavel> responsavel = new HashMap<>();
-
-    /** Caminho do arquivo JSON para persistência dos responsáveis. */
-    private final String caminhoArquivo = "responsaveis.json";
-
-    /** Gson configurado para serialização e desserialização de responsáveis, incluindo LocalDate. */
-    private final Gson gson;
+    /** * Cache em memória dos responsáveis.
+     * Mapeia o CPF (Long) para a instância do objeto {@link Responsavel}.
+     */
+    private final Map<Long, Responsavel> responsaveis = new HashMap<>();
 
     /**
-     * Construtor privado que inicializa o Gson e carrega os responsáveis do arquivo JSON.
+     * Construtor privado.
+     * Define o arquivo como "responsaveis.json" e passa o Type correto para a classe pai.
      */
     private ResponsavelRepository() {
-        gson = new GsonBuilder()
-                .setPrettyPrinting()
-                .registerTypeAdapter(LocalDate.class, new JsonDeserializer<LocalDate>() {
-                    @Override
-                    public LocalDate deserialize(JsonElement json, Type typeOfT, JsonDeserializationContext context) throws JsonParseException {
-                        return LocalDate.parse(json.getAsString(), DateTimeFormatter.ISO_LOCAL_DATE);
-                    }
-                })
-                .registerTypeAdapter(LocalDate.class, new JsonSerializer<LocalDate>() {
-                    @Override
-                    public JsonElement serialize(LocalDate src, Type typeOfSrc, JsonSerializationContext context) {
-                        return new JsonPrimitive(src.format(DateTimeFormatter.ISO_LOCAL_DATE));
-                    }
-                })
-                .create();
-
-        carregarDoArquivo(); // carrega do JSON ao inicializar
+        super("responsaveis.json", new TypeToken<List<Responsavel>>() {}.getType());
+        carregarDoArquivo();
     }
 
     /**
-     * Retorna a instância única do repositório.
+     * Obtém a instância única do repositório de responsáveis.
      *
-     * @return Instância singleton do {@link ResponsavelRepository}
+     * @return A instância Singleton de {@link ResponsavelRepository}.
      */
     public static ResponsavelRepository getInstance() {
-        return instancia;
+        return instance;
     }
 
     /**
      * Retorna o mapa de responsáveis em memória.
      *
-     * @return Mapa de responsáveis, indexado pelo CPF
+     * @return Mapa indexado pelo CPF.
      */
     public Map<Long, Responsavel> getResponsavel() {
-        return responsavel;
+        return responsaveis;
     }
 
     /**
-     * Salva todos os responsáveis em memória no arquivo JSON.
+     * Converte o mapa da memória em uma lista e delega a gravação para a classe pai {@link AbstractJsonRepository}.
      */
     public void salvarNoArquivo() {
-        try (FileWriter writer = new FileWriter(caminhoArquivo)) {
-            List<Responsavel> lista = new ArrayList<>(responsavel.values());
-            gson.toJson(lista, writer);
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
+        super.salvarListaNoArquivo(new ArrayList<>(responsaveis.values()));
     }
 
     /**
-     * Carrega os responsáveis do arquivo JSON para a memória.
-     * Limpa o mapa atual antes de carregar os dados e garante que o endereço nunca seja null.
+     * Carrega a lista do arquivo JSON e atualiza o mapa em memória.
+     * <p>
+     * <b>Regra de Negócio:</b> Verifica se o endereço do responsável está nulo.
+     * Se estiver, inicializa com um novo {@link Endereco} vazio para evitar erros de NullPointer no sistema.
+     * </p>
      */
     public void carregarDoArquivo() {
-        try (FileReader reader = new FileReader(caminhoArquivo)) {
-            Type tipoLista = new TypeToken<List<Responsavel>>() {}.getType();
-            List<Responsavel> lista = gson.fromJson(reader, tipoLista);
+        List<Responsavel> lista = super.carregarListaDoArquivo();
 
-            if (lista == null) {
-                lista = new ArrayList<>();
-            }
+        responsaveis.clear();
 
-            responsavel.clear();
-            for (Responsavel p : lista) {
-                if (p.getEndereco() == null) {
-                    p.setEndereco(new Endereco()); // garante que nunca seja null
-                }
-                responsavel.put(p.getCpf(), p);
+        for (Responsavel r : lista) {
+            // Garante que o endereço não seja nulo, conforme lógica original
+            if (r.getEndereco() == null) {
+                r.setEndereco(new Endereco());
             }
-        } catch (IOException e) {
-            // Se não encontrar o arquivo, inicia vazio
-        } catch (JsonSyntaxException e) {
-            System.err.println("Erro ao ler JSON, inicializando lista vazia: " + e.getMessage());
-            responsavel.clear();
+            responsaveis.put(r.getCpf(), r);
         }
     }
 }
-

@@ -20,14 +20,12 @@ public class TelasJavaFX {
 
     @FXML
     public void initialize() {
-        // Navegação do menu lateral
         btnAlunos.setOnAction(e -> carregarTela("/view/AlunoView.fxml"));
         btnTurmas.setOnAction(e -> carregarTela("/view/TurmaView.fxml"));
         btnProfessores.setOnAction(e -> carregarTela("/view/ProfessorView.fxml"));
         btnResponsaveis.setOnAction(e -> carregarTela("/view/ResponsavelView.fxml"));
         btnHome.setOnAction(e -> carregarTela("/view/HomeView.fxml"));
         btnSair.setOnAction(e -> javafx.application.Platform.exit());
-        // Carrega home automaticamente
         carregarTela("/view/HomeView.fxml");
     }
 

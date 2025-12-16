@@ -1,66 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.ListView?>
-<?import javafx.scene.layout.GridPane?>
-<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.layout.ColumnConstraints?>
-<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
 
-<VBox xmlns="http://javafx.com/javafx/24.0.1"
-      xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="com.escola.raiodesol.controllerfx.HomeJavaFX"
-      spacing="15">
+<VBox spacing="20" style="-fx-background-color: #f4f6f3; -fx-padding: 30;" stylesheets="@../../../../target/classes/css/estilo.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.escola.raiodesol.controllerfx.HomeJavaFX">
 
-    <padding>
-        <Insets top="20" right="20" bottom="20" left="20"/>
-    </padding>
-
-    <!-- Boas-vindas -->
-    <VBox spacing="10" styleClass="welcome-box">
-        <Label styleClass="welcome-title"
-               text="Bem-vindo(a) ao sistema de gestão da escola Raio de Sol!" />
-        <Label styleClass="welcome-subtitle"
-               text="“A educação é a arma mais poderosa que você pode usar para mudar o mundo.” – Nelson Mandela"
-               wrapText="true" />
+    <VBox spacing="5" styleClass="welcome-box">
+        <Label styleClass="welcome-title" style="-fx-text-fill: #ffffff; -fx-font-weight: bold;" text="Bem-vindo(a) ao Raio de Sol!" />
+        <Label styleClass="welcome-subtitle" style="-fx-text-fill: #ffffff;" text="“A educação é a arma mais poderosa que você pode usar para mudar o mundo.” – Nelson Mandela" wrapText="true" />
     </VBox>
 
-    <!-- Cards -->
     <GridPane hgap="20" vgap="20">
         <columnConstraints>
-            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
-            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
-            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
-            <ColumnConstraints hgrow="ALWAYS" percentWidth="25"/>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
         </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="120.0" vgrow="ALWAYS" />
+        </rowConstraints>
 
-        <VBox styleClass="card" GridPane.columnIndex="0">
-            <Label styleClass="card-icon" text="📚"/>
-            <Label styleClass="card-title" text="Total de Alunos"/>
-            <Label fx:id="totalAlunosCard" styleClass="card-value" text="0"/>
+        <VBox alignment="CENTER" styleClass="card" style="-fx-background-color: white; -fx-effect: dropshadow(three-pass-box, rgb(4,4,4), 10, 0, 0, 0);" GridPane.columnIndex="0">
+            <Label styleClass="card-icon" text="👨‍🎓" />
+            <Label styleClass="card-title" style="-fx-text-fill: #040404;" text="Alunos" />
+            <Label fx:id="totalAlunosCard" styleClass="card-value" style="-fx-text-fill: #040404; -fx-font-weight: bold;" text="0" />
         </VBox>
 
-        <VBox styleClass="card" GridPane.columnIndex="1">
-            <Label styleClass="card-icon" text="🏫"/>
-            <Label styleClass="card-title" text="Total de Turmas"/>
-            <Label fx:id="totalTurmasCard" styleClass="card-value" text="0"/>
+        <VBox alignment="CENTER" styleClass="card" style="-fx-background-color: white; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" GridPane.columnIndex="1">
+            <Label styleClass="card-icon" text="🏫" />
+            <Label styleClass="card-title" style="-fx-text-fill: #040404;" text="Turmas" />
+            <Label fx:id="totalTurmasCard" styleClass="card-value" style="-fx-text-fill: #040404; -fx-font-weight: bold;" text="0" />
         </VBox>
 
-        <VBox styleClass="card" GridPane.columnIndex="2">
-            <Label styleClass="card-icon" text="👨‍🏫"/>
-            <Label styleClass="card-title" text="Professores Ativos"/>
-            <Label fx:id="totalProfessoresCard" styleClass="card-value" text="0"/>
+        <VBox alignment="CENTER" styleClass="card" style="-fx-background-color: white; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" GridPane.columnIndex="2">
+            <Label styleClass="card-icon" text="👨‍🏫" />
+            <Label styleClass="card-title" style="-fx-text-fill: #040404;" text="Professores" />
+            <Label fx:id="totalProfessoresCard" styleClass="card-value" style="-fx-text-fill: #040404; -fx-font-weight: bold;" text="0" />
         </VBox>
 
-        <VBox styleClass="card" GridPane.columnIndex="3">
-            <Label styleClass="card-icon" text="👪"/>
-            <Label styleClass="card-title" text="Responsáveis Cadastrados"/>
-            <Label fx:id="totalResponsaveisCard" styleClass="card-value" text="0"/>
+        <VBox alignment="CENTER" styleClass="card" style="-fx-background-color: white; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" GridPane.columnIndex="3">
+            <Label styleClass="card-icon" text="👪" />
+            <Label styleClass="card-title" style="-fx-text-fill: #040404;" text="Responsáveis" />
+            <Label fx:id="totalResponsaveisCard" styleClass="card-value" style="-fx-text-fill: #040404; -fx-font-weight: bold;" text="0" />
         </VBox>
     </GridPane>
 
-    <!-- Atividades recentes -->
-    <VBox spacing="10" styleClass="recent-box">
-        <Label styleClass="recent-title" text="Atividades Recentes"/>
-        <ListView fx:id="recentActivities"/>
+    <VBox spacing="10" styleClass="content-card" style="-fx-background-color: white; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 0); -fx-padding: 15;" VBox.vgrow="ALWAYS">
+        <Label styleClass="section-title" style="-fx-text-fill: #040404; -fx-font-size: 16px; -fx-font-weight: bold;" text="Atividades Recentes" />
+        <ListView fx:id="recentActivities" style="-fx-background-color: transparent; -fx-border-color: transparent;" VBox.vgrow="ALWAYS" />
     </VBox>
 </VBox>

@@ -26,8 +26,6 @@ import java.util.List;
  */
 public abstract class BaseService<Entidade, Chave> {
 
-    // ---------------- CRUD abstrato ----------------
-
     /**
      * Cria uma nova entidade.
      *
