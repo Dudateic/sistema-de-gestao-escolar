@@ -13,7 +13,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>24</maven.compiler.source>
         <maven.compiler.target>24</maven.compiler.target>
-        <javafx.version>24.0.1</javafx.version>
+        <javafx.version>25</javafx.version>
         <javafx.platform>win</javafx.platform>
     </properties>
 
