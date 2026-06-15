@@ -12,7 +12,6 @@ import java.util.Optional;
 
 public class ProfessorJavaFX {
 
-    // ===================== Campos FXML =====================
     @FXML private TextField nomeField, cpfField, telefoneField, formacaoField;
     @FXML private DatePicker dataNascimentoPicker;
     @FXML private TextField enderecoRuaField, enderecoBairroField, enderecoCepField, enderecoCidadeField, enderecoEstadoField;
@@ -169,7 +168,6 @@ public class ProfessorJavaFX {
         professorAtual.setDataNascimento(nascimentoAtualizarPicker.getValue());
         professorAtual.setFormacao(formacaoAtualizarField.getText().trim());
 
-        // Atualiza endereço a partir dos campos de atualização
         professorAtual.setEndereco(new Endereco(
                 enderecoRuaAtualizarField.getText().trim(),
                 enderecoBairroAtualizarField.getText().trim(),
