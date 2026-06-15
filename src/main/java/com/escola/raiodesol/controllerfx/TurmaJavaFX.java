@@ -45,7 +45,6 @@ public class TurmaJavaFX {
 
     @FXML private TextField buscaListarField;
 
-    @FXML private StackPane conteudoArea;
     @FXML private ScrollPane mostrarCadastro;
     @FXML private ScrollPane mostrarAtualizacao;
     @FXML private ScrollPane mostrarListar;
@@ -156,7 +155,6 @@ public class TurmaJavaFX {
         });
     }
 
-    // =================== Ações UI ===================
     @FXML public void mostrarCadastro() {
         mostrarCadastro.setVisible(true); mostrarCadastro.setManaged(true);
         mostrarAtualizacao.setVisible(false); mostrarAtualizacao.setManaged(false);
@@ -212,14 +210,13 @@ public class TurmaJavaFX {
 
         String resultado = turmaController.salvarTurma(turma, null);
         if (resultado.isEmpty()) {
-            // --- LOG NA HOME ---
             HomeJavaFX.registrarLog("Nova turma criada: " + turma.getSerie());
 
             mostrarErro("Turma salva com sucesso!");
             atualizarTabela();
             onLimpar();
         } else {
-            mostrarErro(resultado); // mostra a mensagem de erro retornada pelo controller/service
+            mostrarErro(resultado);
         }
     }
 
@@ -278,7 +275,6 @@ public class TurmaJavaFX {
 
             String resultado = turmaController.salvarTurma(turmaSelecionada, chaveAntigaTurma);
             if (resultado.isEmpty()) {
-                // --- LOG NA HOME ---
                 HomeJavaFX.registrarLog("Turma atualizada: " + turmaSelecionada.getSerie());
 
                 mostrarErro("Turma atualizada com sucesso!");
@@ -313,7 +309,6 @@ public class TurmaJavaFX {
         if(selecionada != null) {
             turmaController.removerTurma(selecionada);
 
-            // --- LOG NA HOME ---
             HomeJavaFX.registrarLog("Turma excluída: " + selecionada.getSerie());
 
             mostrarErro("Turma excluída com sucesso!");

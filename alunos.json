@@ -1,42 +1,590 @@
 [
-  { "nome": "Harry Potter", "cpf": 10000000001, "naturalidade": "UK", "cpfResponsavel": 90000000001, "dataNascimento": "2012-07-31", "endereco": { "rua": "Rua dos Alfeneiros", "bairro": "Little Whinging", "cep": 10000000, "cidade": "Surrey", "estado": "UK" } },
-  { "nome": "Ron Weasley", "cpf": 10000000002, "naturalidade": "UK", "cpfResponsavel": 90000000002, "dataNascimento": "2012-03-01", "endereco": { "rua": "A Toca", "bairro": "Ottery", "cep": 10000001, "cidade": "Devon", "estado": "UK" } },
-  { "nome": "Hermione Granger", "cpf": 10000000003, "naturalidade": "UK", "cpfResponsavel": 90000000001, "dataNascimento": "2011-09-19", "endereco": { "rua": "Hampstead Garden", "bairro": "Londres", "cep": 10000003, "cidade": "Londres", "estado": "UK" } },
-  { "nome": "Draco Malfoy", "cpf": 10000000004, "naturalidade": "UK", "cpfResponsavel": 90000000011, "dataNascimento": "2012-06-05", "endereco": { "rua": "Mansão Malfoy", "bairro": "Wiltshire", "cep": 10000002, "cidade": "UK", "estado": "UK" } },
-  { "nome": "Ginny Weasley", "cpf": 10000000005, "naturalidade": "UK", "cpfResponsavel": 90000000002, "dataNascimento": "2013-08-11", "endereco": { "rua": "A Toca", "bairro": "Ottery", "cep": 10000001, "cidade": "Devon", "estado": "UK" } },
-  { "nome": "Neville Longbottom", "cpf": 10000000006, "naturalidade": "UK", "cpfResponsavel": 90000000001, "dataNascimento": "2012-07-30", "endereco": { "rua": "St Mungos", "bairro": "Londres", "cep": 10000004, "cidade": "Londres", "estado": "UK" } },
-  { "nome": "Luna Lovegood", "cpf": 10000000007, "naturalidade": "UK", "cpfResponsavel": 90000000002, "dataNascimento": "2013-02-13", "endereco": { "rua": "O Pasquim", "bairro": "Devon", "cep": 10000005, "cidade": "Devon", "estado": "UK" } },
-  { "nome": "Will Byers", "cpf": 20000000001, "naturalidade": "EUA", "cpfResponsavel": 90000000003, "dataNascimento": "2012-03-22", "endereco": { "rua": "Rua Maple", "bairro": "Centro", "cep": 20000000, "cidade": "Hawkins", "estado": "IN" } },
-  { "nome": "Mike Wheeler", "cpf": 20000000002, "naturalidade": "EUA", "cpfResponsavel": 90000000012, "dataNascimento": "2012-04-07", "endereco": { "rua": "Rua Maple", "bairro": "Centro", "cep": 20000000, "cidade": "Hawkins", "estado": "IN" } },
-  { "nome": "Eleven Hopper", "cpf": 20000000003, "naturalidade": "EUA", "cpfResponsavel": 90000000004, "dataNascimento": "2012-05-15", "endereco": { "rua": "Cabana da Floresta", "bairro": "Mirkwood", "cep": 20000001, "cidade": "Hawkins", "estado": "IN" } },
-  { "nome": "Dustin Henderson", "cpf": 20000000004, "naturalidade": "EUA", "cpfResponsavel": 90000000003, "dataNascimento": "2012-05-20", "endereco": { "rua": "Rua Maple", "bairro": "Centro", "cep": 20000000, "cidade": "Hawkins", "estado": "IN" } },
-  { "nome": "Lucas Sinclair", "cpf": 20000000005, "naturalidade": "EUA", "cpfResponsavel": 90000000003, "dataNascimento": "2012-06-10", "endereco": { "rua": "Rua Maple", "bairro": "Centro", "cep": 20000000, "cidade": "Hawkins", "estado": "IN" } },
-  { "nome": "Max Mayfield", "cpf": 20000000006, "naturalidade": "EUA", "cpfResponsavel": 90000000003, "dataNascimento": "2012-09-05", "endereco": { "rua": "Trailer Park", "bairro": "Periferia", "cep": 20000002, "cidade": "Hawkins", "estado": "IN" } },
-  { "nome": "Wandinha Addams", "cpf": 30000000001, "naturalidade": "EUA", "cpfResponsavel": 90000000005, "dataNascimento": "2012-10-13", "endereco": { "rua": "Cemetery Lane", "bairro": "Bruma", "cep": 30000000, "cidade": "Westfield", "estado": "NJ" } },
-  { "nome": "Feioso Addams", "cpf": 30000000002, "naturalidade": "EUA", "cpfResponsavel": 90000000005, "dataNascimento": "2014-01-01", "endereco": { "rua": "Cemetery Lane", "bairro": "Bruma", "cep": 30000000, "cidade": "Westfield", "estado": "NJ" } },
-  { "nome": "Enid Sinclair", "cpf": 30000000003, "naturalidade": "EUA", "cpfResponsavel": 90000000005, "dataNascimento": "2012-07-20", "endereco": { "rua": "Floresta", "bairro": "Lobisomem", "cep": 30000001, "cidade": "Westfield", "estado": "NJ" } },
-  { "nome": "Percy Jackson", "cpf": 40000000001, "naturalidade": "EUA", "cpfResponsavel": 90000000009, "dataNascimento": "2012-08-18", "endereco": { "rua": "Upper East Side", "bairro": "Manhattan", "cep": 40000001, "cidade": "Nova York", "estado": "NY" } },
-  { "nome": "Annabeth Chase", "cpf": 40000000002, "naturalidade": "EUA", "cpfResponsavel": 90000000009, "dataNascimento": "2012-07-12", "endereco": { "rua": "Olimpo", "bairro": "Empire State", "cep": 40000099, "cidade": "Nova York", "estado": "NY" } },
-  { "nome": "Grover Underwood", "cpf": 40000000003, "naturalidade": "EUA", "cpfResponsavel": 90000000009, "dataNascimento": "2012-05-05", "endereco": { "rua": "Acampamento Meio-Sangue", "bairro": "Long Island", "cep": 40000088, "cidade": "Nova York", "estado": "NY" } },
-  { "nome": "Nico di Angelo", "cpf": 40000000004, "naturalidade": "IT", "cpfResponsavel": 90000000009, "dataNascimento": "1940-01-20", "endereco": { "rua": "Mundo Inferior", "bairro": "Hades", "cep": 66666666, "cidade": "Los Angeles", "estado": "CA" } },
-  { "nome": "Peter Parker", "cpf": 50000000001, "naturalidade": "EUA", "cpfResponsavel": 90000000006, "dataNascimento": "2015-08-10", "endereco": { "rua": "Ingram Street", "bairro": "Queens", "cep": 40000000, "cidade": "Nova York", "estado": "NY" } },
-  { "nome": "Miles Morales", "cpf": 50000000002, "naturalidade": "EUA", "cpfResponsavel": 90000000013, "dataNascimento": "2016-01-15", "endereco": { "rua": "Brooklyn Heights", "bairro": "Brooklyn", "cep": 40000002, "cidade": "Nova York", "estado": "NY" } },
-  { "nome": "Gwen Stacy", "cpf": 50000000003, "naturalidade": "EUA", "cpfResponsavel": 90000000006, "dataNascimento": "2015-12-10", "endereco": { "rua": "Chelsea", "bairro": "Manhattan", "cep": 40000003, "cidade": "Nova York", "estado": "NY" } },
-  { "nome": "Kamala Khan", "cpf": 50000000004, "naturalidade": "EUA", "cpfResponsavel": 90000000006, "dataNascimento": "2016-03-22", "endereco": { "rua": "Jersey City", "bairro": "Jersey", "cep": 40000004, "cidade": "New Jersey", "estado": "NJ" } },
-  { "nome": "Luke Skywalker", "cpf": 60000000001, "naturalidade": "Tatooine", "cpfResponsavel": 90000000007, "dataNascimento": "2015-05-04", "endereco": { "rua": "Fazenda de Umidade", "bairro": "Deserto", "cep": 50000002, "cidade": "Tatooine", "estado": "GL" } },
-  { "nome": "Leia Organa", "cpf": 60000000002, "naturalidade": "Alderaan", "cpfResponsavel": 90000000014, "dataNascimento": "2015-05-04", "endereco": { "rua": "Palácio Real", "bairro": "Alderaan", "cep": 50000001, "cidade": "Espaço", "estado": "GL" } },
-  { "nome": "Ahsoka Tano", "cpf": 60000000003, "naturalidade": "Shili", "cpfResponsavel": 90000000007, "dataNascimento": "2014-08-15", "endereco": { "rua": "Templo Jedi", "bairro": "Coruscant", "cep": 50000003, "cidade": "Espaço", "estado": "GL" } },
-  { "nome": "Ezra Bridger", "cpf": 60000000004, "naturalidade": "Lothal", "cpfResponsavel": 90000000014, "dataNascimento": "2015-05-04", "endereco": { "rua": "Torre de Comunicação", "bairro": "Lothal", "cep": 50000004, "cidade": "Espaço", "estado": "GL" } },
-  { "nome": "Sabine Wren", "cpf": 60000000005, "naturalidade": "Mandalore", "cpfResponsavel": 90000000014, "dataNascimento": "2014-02-10", "endereco": { "rua": "Keldabe", "bairro": "Mandalore", "cep": 50000005, "cidade": "Espaço", "estado": "GL" } },
-  { "nome": "Aang Airbender", "cpf": 70000000001, "naturalidade": "Ar", "cpfResponsavel": 90000000010, "dataNascimento": "2015-10-10", "endereco": { "rua": "Templo do Ar", "bairro": "Sul", "cep": 70000001, "cidade": "Ar", "estado": "AT" } },
-  { "nome": "Katara Water", "cpf": 70000000002, "naturalidade": "Agua", "cpfResponsavel": 90000000010, "dataNascimento": "2015-11-15", "endereco": { "rua": "Tribo da Água", "bairro": "Polo Sul", "cep": 70000000, "cidade": "Gelo", "estado": "AT" } },
-  { "nome": "Sokka Water", "cpf": 70000000003, "naturalidade": "Agua", "cpfResponsavel": 90000000010, "dataNascimento": "2014-04-01", "endereco": { "rua": "Tribo da Água", "bairro": "Polo Sul", "cep": 70000000, "cidade": "Gelo", "estado": "AT" } },
-  { "nome": "Toph Beifong", "cpf": 70000000004, "naturalidade": "Terra", "cpfResponsavel": 90000000010, "dataNascimento": "2015-06-06", "endereco": { "rua": "Mansão Beifong", "bairro": "Gaoling", "cep": 70000002, "cidade": "Terra", "estado": "AT" } },
-  { "nome": "Zuko Fire", "cpf": 70000000005, "naturalidade": "Fogo", "cpfResponsavel": 90000000010, "dataNascimento": "2013-09-20", "endereco": { "rua": "Palácio do Fogo", "bairro": "Capital", "cep": 70000003, "cidade": "Fogo", "estado": "AT" } },
-  { "nome": "Simba Lion", "cpf": 80000000001, "naturalidade": "AF", "cpfResponsavel": 90000000008, "dataNascimento": "2016-07-20", "endereco": { "rua": "Pedra do Rei", "bairro": "Savana", "cep": 60000000, "cidade": "África", "estado": "AF" } },
-  { "nome": "Nala Lion", "cpf": 80000000002, "naturalidade": "AF", "cpfResponsavel": 90000000008, "dataNascimento": "2016-08-10", "endereco": { "rua": "Pedra do Rei", "bairro": "Savana", "cep": 60000000, "cidade": "África", "estado": "AF" } },
-  { "nome": "Thor Odinson", "cpf": 80000000003, "naturalidade": "Asgard", "cpfResponsavel": 90000000015, "dataNascimento": "2014-01-01", "endereco": { "rua": "Palácio Dourado", "bairro": "Asgard", "cep": 90000000, "cidade": "Asgard", "estado": "AS" } },
-  { "nome": "Loki Laufeyson", "cpf": 80000000004, "naturalidade": "Jotunheim", "cpfResponsavel": 90000000015, "dataNascimento": "2014-01-01", "endereco": { "rua": "Palácio Dourado", "bairro": "Asgard", "cep": 90000000, "cidade": "Asgard", "estado": "AS" } },
-  { "nome": "Miguel Rivera", "cpf": 80000000005, "naturalidade": "Mexico", "cpfResponsavel": 90000000006, "dataNascimento": "2016-11-02", "endereco": { "rua": "Santa Cecilia", "bairro": "Praça", "cep": 80000000, "cidade": "Mexico", "estado": "MX" } },
-  { "nome": "Dash Parr", "cpf": 80000000006, "naturalidade": "EUA", "cpfResponsavel": 90000000006, "dataNascimento": "2016-05-10", "endereco": { "rua": "Metroville", "bairro": "Subúrbio", "cep": 80000001, "cidade": "Metroville", "estado": "US" } }
+  {
+    "naturalidade": "Agua",
+    "cpfResponsavel": 90000000010,
+    "nome": "Sokka Water",
+    "dataNascimento": "2014-04-01",
+    "endereco": {
+      "rua": "Tribo da Água",
+      "bairro": "Polo Sul",
+      "cep": 70000000,
+      "cidade": "Gelo",
+      "estado": "AT"
+    },
+    "cpf": 70000000003
+  },
+  {
+    "naturalidade": "Agua",
+    "cpfResponsavel": 90000000010,
+    "nome": "Katara Water",
+    "dataNascimento": "2015-11-15",
+    "endereco": {
+      "rua": "Tribo da Água",
+      "bairro": "Polo Sul",
+      "cep": 70000000,
+      "cidade": "Gelo",
+      "estado": "AT"
+    },
+    "cpf": 70000000002
+  },
+  {
+    "naturalidade": "Ar",
+    "cpfResponsavel": 90000000010,
+    "nome": "Aang Airbender",
+    "dataNascimento": "2015-10-10",
+    "endereco": {
+      "rua": "Templo do Ar",
+      "bairro": "Sul",
+      "cep": 70000001,
+      "cidade": "Ar",
+      "estado": "AT"
+    },
+    "cpf": 70000000001
+  },
+  {
+    "naturalidade": "Fogo",
+    "cpfResponsavel": 90000000010,
+    "nome": "Zuko Fire",
+    "dataNascimento": "2013-09-20",
+    "endereco": {
+      "rua": "Palácio do Fogo",
+      "bairro": "Capital",
+      "cep": 70000003,
+      "cidade": "Fogo",
+      "estado": "AT"
+    },
+    "cpf": 70000000005
+  },
+  {
+    "naturalidade": "Terra",
+    "cpfResponsavel": 90000000010,
+    "nome": "Toph Beifong",
+    "dataNascimento": "2015-06-06",
+    "endereco": {
+      "rua": "Mansão Beifong",
+      "bairro": "Gaoling",
+      "cep": 70000002,
+      "cidade": "Terra",
+      "estado": "AT"
+    },
+    "cpf": 70000000004
+  },
+  {
+    "naturalidade": "UK",
+    "cpfResponsavel": 90000000001,
+    "nome": "Harry Potter",
+    "dataNascimento": "2012-07-31",
+    "endereco": {
+      "rua": "Rua dos Alfeneiros",
+      "bairro": "Little Whinging",
+      "cep": 10000000,
+      "cidade": "Surrey",
+      "estado": "UK"
+    },
+    "cpf": 10000000001
+  },
+  {
+    "naturalidade": "Alderaan",
+    "cpfResponsavel": 90000000014,
+    "nome": "Leia Organa",
+    "dataNascimento": "2015-05-04",
+    "endereco": {
+      "rua": "Palácio Real",
+      "bairro": "Alderaan",
+      "cep": 50000001,
+      "cidade": "Espaço",
+      "estado": "GL"
+    },
+    "cpf": 60000000002
+  },
+  {
+    "naturalidade": "Mexico",
+    "cpfResponsavel": 90000000006,
+    "nome": "Miguel Rivera",
+    "dataNascimento": "2016-11-02",
+    "endereco": {
+      "rua": "Santa Cecilia",
+      "bairro": "Praça",
+      "cep": 80000000,
+      "cidade": "Mexico",
+      "estado": "MX"
+    },
+    "cpf": 80000000005
+  },
+  {
+    "naturalidade": "Shili",
+    "cpfResponsavel": 90000000007,
+    "nome": "Ahsoka Tano",
+    "dataNascimento": "2014-08-15",
+    "endereco": {
+      "rua": "Templo Jedi",
+      "bairro": "Coruscant",
+      "cep": 50000003,
+      "cidade": "Espaço",
+      "estado": "GL"
+    },
+    "cpf": 60000000003
+  },
+  {
+    "naturalidade": "Jotunheim",
+    "cpfResponsavel": 90000000015,
+    "nome": "Loki Laufeyson",
+    "dataNascimento": "2014-01-01",
+    "endereco": {
+      "rua": "Palácio Dourado",
+      "bairro": "Asgard",
+      "cep": 90000000,
+      "cidade": "Asgard",
+      "estado": "AS"
+    },
+    "cpf": 80000000004
+  },
+  {
+    "naturalidade": "UK",
+    "cpfResponsavel": 90000000001,
+    "nome": "Hermione Granger",
+    "dataNascimento": "2011-09-19",
+    "endereco": {
+      "rua": "Hampstead Garden",
+      "bairro": "Londres",
+      "cep": 10000003,
+      "cidade": "Londres",
+      "estado": "UK"
+    },
+    "cpf": 10000000003
+  },
+  {
+    "naturalidade": "UK",
+    "cpfResponsavel": 90000000002,
+    "nome": "Ron Weasley",
+    "dataNascimento": "2012-03-01",
+    "endereco": {
+      "rua": "A Toca",
+      "bairro": "Ottery",
+      "cep": 10000001,
+      "cidade": "Devon",
+      "estado": "UK"
+    },
+    "cpf": 10000000002
+  },
+  {
+    "naturalidade": "Tatooine",
+    "cpfResponsavel": 90000000007,
+    "nome": "Luke Skywalker",
+    "dataNascimento": "2015-05-04",
+    "endereco": {
+      "rua": "Fazenda de Umidade",
+      "bairro": "Deserto",
+      "cep": 50000002,
+      "cidade": "Tatooine",
+      "estado": "GL"
+    },
+    "cpf": 60000000001
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000006,
+    "nome": "Dash Parr",
+    "dataNascimento": "2016-05-10",
+    "endereco": {
+      "rua": "Metroville",
+      "bairro": "Subúrbio",
+      "cep": 80000001,
+      "cidade": "Metroville",
+      "estado": "US"
+    },
+    "cpf": 80000000006
+  },
+  {
+    "naturalidade": "UK",
+    "cpfResponsavel": 90000000002,
+    "nome": "Ginny Weasley",
+    "dataNascimento": "2013-08-11",
+    "endereco": {
+      "rua": "A Toca",
+      "bairro": "Ottery",
+      "cep": 10000001,
+      "cidade": "Devon",
+      "estado": "UK"
+    },
+    "cpf": 10000000005
+  },
+  {
+    "naturalidade": "AF",
+    "cpfResponsavel": 90000000008,
+    "nome": "Simba Lion",
+    "dataNascimento": "2016-07-20",
+    "endereco": {
+      "rua": "Pedra do Rei",
+      "bairro": "Savana",
+      "cep": 60000000,
+      "cidade": "África",
+      "estado": "AF"
+    },
+    "cpf": 80000000001
+  },
+  {
+    "naturalidade": "UK",
+    "cpfResponsavel": 90000000011,
+    "nome": "Draco Malfoy",
+    "dataNascimento": "2012-06-05",
+    "endereco": {
+      "rua": "Mansão Malfoy",
+      "bairro": "Wiltshire",
+      "cep": 10000002,
+      "cidade": "UK",
+      "estado": "UK"
+    },
+    "cpf": 10000000004
+  },
+  {
+    "naturalidade": "UK",
+    "cpfResponsavel": 90000000002,
+    "nome": "Luna Lovegood",
+    "dataNascimento": "2013-02-13",
+    "endereco": {
+      "rua": "O Pasquim",
+      "bairro": "Devon",
+      "cep": 10000005,
+      "cidade": "Devon",
+      "estado": "UK"
+    },
+    "cpf": 10000000007
+  },
+  {
+    "naturalidade": "Lothal",
+    "cpfResponsavel": 90000000014,
+    "nome": "Ezra Bridger",
+    "dataNascimento": "2015-05-04",
+    "endereco": {
+      "rua": "Torre de Comunicação",
+      "bairro": "Lothal",
+      "cep": 50000004,
+      "cidade": "Espaço",
+      "estado": "GL"
+    },
+    "cpf": 60000000004
+  },
+  {
+    "naturalidade": "Asgard",
+    "cpfResponsavel": 90000000015,
+    "nome": "Thor Odinson",
+    "dataNascimento": "2014-01-01",
+    "endereco": {
+      "rua": "Palácio Dourado",
+      "bairro": "Asgard",
+      "cep": 90000000,
+      "cidade": "Asgard",
+      "estado": "AS"
+    },
+    "cpf": 80000000003
+  },
+  {
+    "naturalidade": "UK",
+    "cpfResponsavel": 90000000001,
+    "nome": "Neville Longbottom",
+    "dataNascimento": "2012-07-30",
+    "endereco": {
+      "rua": "St Mungos",
+      "bairro": "Londres",
+      "cep": 10000004,
+      "cidade": "Londres",
+      "estado": "UK"
+    },
+    "cpf": 10000000006
+  },
+  {
+    "naturalidade": "Mandalore",
+    "cpfResponsavel": 90000000014,
+    "nome": "Sabine Wren",
+    "dataNascimento": "2014-02-10",
+    "endereco": {
+      "rua": "Keldabe",
+      "bairro": "Mandalore",
+      "cep": 50000005,
+      "cidade": "Espaço",
+      "estado": "GL"
+    },
+    "cpf": 60000000005
+  },
+  {
+    "naturalidade": "AF",
+    "cpfResponsavel": 90000000008,
+    "nome": "Nala Lion",
+    "dataNascimento": "2016-08-10",
+    "endereco": {
+      "rua": "Pedra do Rei",
+      "bairro": "Savana",
+      "cep": 60000000,
+      "cidade": "África",
+      "estado": "AF"
+    },
+    "cpf": 80000000002
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000004,
+    "nome": "Eleven Hopper",
+    "dataNascimento": "2012-05-15",
+    "endereco": {
+      "rua": "Cabana da Floresta",
+      "bairro": "Mirkwood",
+      "cep": 20000001,
+      "cidade": "Hawkins",
+      "estado": "IN"
+    },
+    "cpf": 20000000003
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000012,
+    "nome": "Mike Wheeler",
+    "dataNascimento": "2012-04-07",
+    "endereco": {
+      "rua": "Rua Maple",
+      "bairro": "Centro",
+      "cep": 20000000,
+      "cidade": "Hawkins",
+      "estado": "IN"
+    },
+    "cpf": 20000000002
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000003,
+    "nome": "Will Byers",
+    "dataNascimento": "2012-03-22",
+    "endereco": {
+      "rua": "Rua Maple",
+      "bairro": "Centro",
+      "cep": 20000000,
+      "cidade": "Hawkins",
+      "estado": "IN"
+    },
+    "cpf": 20000000001
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000003,
+    "nome": "Max Mayfield",
+    "dataNascimento": "2012-09-05",
+    "endereco": {
+      "rua": "Trailer Park",
+      "bairro": "Periferia",
+      "cep": 20000002,
+      "cidade": "Hawkins",
+      "estado": "IN"
+    },
+    "cpf": 20000000006
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000003,
+    "nome": "Lucas Sinclair",
+    "dataNascimento": "2012-06-10",
+    "endereco": {
+      "rua": "Rua Maple",
+      "bairro": "Centro",
+      "cep": 20000000,
+      "cidade": "Hawkins",
+      "estado": "IN"
+    },
+    "cpf": 20000000005
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000003,
+    "nome": "Dustin Henderson",
+    "dataNascimento": "2012-05-20",
+    "endereco": {
+      "rua": "Rua Maple",
+      "bairro": "Centro",
+      "cep": 20000000,
+      "cidade": "Hawkins",
+      "estado": "IN"
+    },
+    "cpf": 20000000004
+  },
+  {
+    "naturalidade": "IT",
+    "cpfResponsavel": 90000000009,
+    "nome": "Nico di Angelo",
+    "dataNascimento": "1940-01-20",
+    "endereco": {
+      "rua": "Mundo Inferior",
+      "bairro": "Hades",
+      "cep": 66666666,
+      "cidade": "Los Angeles",
+      "estado": "CA"
+    },
+    "cpf": 40000000004
+  },
+  {
+    "naturalidade": "Gramado",
+    "cpfResponsavel": 11391082554,
+    "nome": "Join",
+    "dataNascimento": "2003-03-13",
+    "endereco": {
+      "rua": "Rua Anoide",
+      "bairro": "Gramado",
+      "cep": 14520320,
+      "cidade": "Barreira",
+      "estado": "BA"
+    },
+    "cpf": 15484523667
+  },
+  {
+    "naturalidade": "Manday",
+    "cpfResponsavel": 14785236954,
+    "nome": "Sven",
+    "dataNascimento": "2023-06-08",
+    "endereco": {
+      "rua": "Gramado",
+      "bairro": "Snoida",
+      "cep": 1542364,
+      "cidade": "Salvador",
+      "estado": "BA"
+    },
+    "cpf": 12154656856
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000005,
+    "nome": "Wandinha Addams",
+    "dataNascimento": "2012-10-13",
+    "endereco": {
+      "rua": "Cemetery Lane",
+      "bairro": "Bruma",
+      "cep": 30000000,
+      "cidade": "Westfield",
+      "estado": "NJ"
+    },
+    "cpf": 30000000001
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000009,
+    "nome": "Annabeth Chase",
+    "dataNascimento": "2012-07-12",
+    "endereco": {
+      "rua": "Olimpo",
+      "bairro": "Empire State",
+      "cep": 40000099,
+      "cidade": "Nova York",
+      "estado": "NY"
+    },
+    "cpf": 40000000002
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000009,
+    "nome": "Grover Underwood",
+    "dataNascimento": "2012-05-05",
+    "endereco": {
+      "rua": "Acampamento Meio-Sangue",
+      "bairro": "Long Island",
+      "cep": 40000088,
+      "cidade": "Nova York",
+      "estado": "NY"
+    },
+    "cpf": 40000000003
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000005,
+    "nome": "Enid Sinclair",
+    "dataNascimento": "2012-07-20",
+    "endereco": {
+      "rua": "Floresta",
+      "bairro": "Lobisomem",
+      "cep": 30000001,
+      "cidade": "Westfield",
+      "estado": "NJ"
+    },
+    "cpf": 30000000003
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000005,
+    "nome": "Feioso Addams",
+    "dataNascimento": "2014-01-01",
+    "endereco": {
+      "rua": "Cemetery Lane",
+      "bairro": "Bruma",
+      "cep": 30000000,
+      "cidade": "Westfield",
+      "estado": "NJ"
+    },
+    "cpf": 30000000002
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000009,
+    "nome": "Percy Jackson",
+    "dataNascimento": "2012-08-18",
+    "endereco": {
+      "rua": "Upper East Side",
+      "bairro": "Manhattan",
+      "cep": 40000001,
+      "cidade": "Nova York",
+      "estado": "NY"
+    },
+    "cpf": 40000000001
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000006,
+    "nome": "Peter Parker",
+    "dataNascimento": "2015-08-10",
+    "endereco": {
+      "rua": "Ingram Street",
+      "bairro": "Queens",
+      "cep": 40000000,
+      "cidade": "Nova York",
+      "estado": "NY"
+    },
+    "cpf": 50000000001
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000013,
+    "nome": "Miles Morales",
+    "dataNascimento": "2016-01-15",
+    "endereco": {
+      "rua": "Brooklyn Heights",
+      "bairro": "Brooklyn",
+      "cep": 40000002,
+      "cidade": "Nova York",
+      "estado": "NY"
+    },
+    "cpf": 50000000002
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000006,
+    "nome": "Gwen Stacy",
+    "dataNascimento": "2015-12-10",
+    "endereco": {
+      "rua": "Chelsea",
+      "bairro": "Manhattan",
+      "cep": 40000003,
+      "cidade": "Nova York",
+      "estado": "NY"
+    },
+    "cpf": 50000000003
+  },
+  {
+    "naturalidade": "EUA",
+    "cpfResponsavel": 90000000006,
+    "nome": "Kamala Khan",
+    "dataNascimento": "2016-03-22",
+    "endereco": {
+      "rua": "Jersey City",
+      "bairro": "Jersey",
+      "cep": 40000004,
+      "cidade": "New Jersey",
+      "estado": "NJ"
+    },
+    "cpf": 50000000004
+  }
 ]

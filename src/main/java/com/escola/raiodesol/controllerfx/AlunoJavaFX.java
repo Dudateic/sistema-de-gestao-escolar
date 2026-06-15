@@ -22,24 +22,20 @@ import java.util.List;
 
 public class AlunoJavaFX {
 
-    // ===================== Campos Responsável =====================
     @FXML private TextField nomeRespField, cpfRespField, telefoneRespField;
     @FXML private DatePicker nascimentoRespPicker;
     @FXML private TextField ruaField, bairroField, cidadeField, estadoField, cepField;
 
-    // ===================== Campos Aluno (Cadastro) =====================
     @FXML private TextField nomeAlunoField, cpfAlunoField, naturalidadeAlunoField;
     @FXML private DatePicker nascimentoAlunoPicker;
     @FXML private ComboBox<String> turmaAlunoBox;
     @FXML private TextField ruaAlunoField, bairroAlunoField, cidadeAlunoField, estadoAlunoField, cepAlunoField;
 
-    // ===================== Campos Aluno (Atualizar) =====================
     @FXML private TextField nomeField, cpfField, naturalidadeField;
     @FXML private DatePicker nascimentoPicker;
     @FXML private ComboBox<String> turmaComboBox;
     @FXML private TextField ruaAlunoFieldUp, bairroAlunoFieldUp, cidadeAlunoFieldUp, estadoAlunoFieldUp, cepAlunoFieldUp;
 
-    // ===================== Tabelas =====================
     @FXML private TableView<Aluno> tabelaAlunos;
     @FXML private TableColumn<Aluno, String> colNome;
     @FXML private TableColumn<Aluno, Long> colCpf;
@@ -67,7 +63,7 @@ public class AlunoJavaFX {
 
     @FXML
     public void initialize() {
-        // Popula ComboBoxes de turmas
+        //  ComboBoxes de turmas
         List<String> turmas = turmaController.listarTurmas().stream().map(Turma::getSerie).toList();
         turmaAlunoBox.setItems(FXCollections.observableArrayList(turmas));
         turmaComboBox.setItems(FXCollections.observableArrayList(turmas));
@@ -91,15 +87,16 @@ public class AlunoJavaFX {
                 a.getValue().getTurmaAtual() != null ? a.getValue().getTurmaAtual().getSerie() : ""));
         tabelaListarAlunos.setItems(lista);
 
-        // Formatação de datas
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy");
-        colNascimento.setCellFactory(column -> new TableCell<>() {
+
+        colNascimento.setCellFactory(col -> new TableCell<Aluno, LocalDate>() {
             @Override
             protected void updateItem(LocalDate item, boolean empty) {
                 super.updateItem(item, empty);
                 setText(empty || item == null ? "" : formatter.format(item));
             }
         });
+
         colNascimentoAluno.setCellFactory(column -> new TableCell<>() {
             @Override
             protected void updateItem(LocalDate item, boolean empty) {
@@ -128,7 +125,6 @@ public class AlunoJavaFX {
         atualizarTabela();
     }
 
-    // ===================== Métodos de Navegação =====================
     @FXML
     private void mostrarCadastro() {
         mostrarCadastro.setVisible(true); mostrarCadastro.setManaged(true);
@@ -150,12 +146,10 @@ public class AlunoJavaFX {
         mostrarListar.setVisible(true); mostrarListar.setManaged(true);
     }
 
-    // ===================== Cadastro =====================
     @FXML
     private void adicionarAlunoAction() {
         Aluno aluno = criarAlunoFromCampos();
         if (aluno != null) {
-            // --- LOG NA HOME ---
             HomeJavaFX.registrarLog("Novo aluno matriculado: " + aluno.getNome());
 
             atualizarTabela();
@@ -166,12 +160,10 @@ public class AlunoJavaFX {
 
     private Aluno criarAlunoFromCampos() {
         try {
-            // CPF e CEP do responsável
             long cpfResp = Long.parseLong(cpfRespField.getText().trim());
             long telefoneResp = Long.parseLong(telefoneRespField.getText().trim());
             long cepResp = Long.parseLong(cepField.getText().trim());
 
-            // Cria responsável
             responsavelController.salvarResponsavel(
                     nomeRespField.getText().trim(),
                     cpfResp,
@@ -203,7 +195,6 @@ public class AlunoJavaFX {
                     null
             );
 
-            // Vincula ao professor se selecionado
             String tipoResp = tipoResponsavelBox.getValue();
             if ("Professor".equals(tipoResp) && professorBox.getValue() != null) {
                 Professor prof = professores.stream()
@@ -226,7 +217,6 @@ public class AlunoJavaFX {
     }
 
 
-    // ===================== Atualização =====================
     @FXML
     private void atualizarAlunoAction() {
         Aluno aluno = tabelaAlunos.getSelectionModel().getSelectedItem();
@@ -247,7 +237,6 @@ public class AlunoJavaFX {
 
                 alunoController.atualizarAluno(aluno, aluno.getTurmaAtual() != null ? aluno.getTurmaAtual().getSerie() : null);
 
-                // --- LOG NA HOME ---
                 HomeJavaFX.registrarLog("Dados do aluno atualizados: " + aluno.getNome());
 
                 atualizarTabela();
@@ -291,7 +280,6 @@ public class AlunoJavaFX {
         }
     }
 
-    // ===================== Exclusão =====================
     @FXML
     private void deletarAluno() {
         Aluno selecionado = tabelaListarAlunos.getSelectionModel().getSelectedItem();
@@ -299,7 +287,6 @@ public class AlunoJavaFX {
             Responsavel responsavel = responsavelController.buscarPorId(selecionado.getCpfResponsavel());
             alunoController.deletarAluno(selecionado.getCpf(), responsavel);
 
-            // --- LOG NA HOME ---
             HomeJavaFX.registrarLog("Aluno excluído do sistema: " + selecionado.getNome());
 
             atualizarTabela();
@@ -309,7 +296,6 @@ public class AlunoJavaFX {
         }
     }
 
-    // ===================== Busca =====================
     @FXML
     private void buscarAlunosAction() {
         lista.setAll(alunoController.buscarPorNome(buscaField.getText()));
@@ -321,7 +307,6 @@ public class AlunoJavaFX {
         atualizarTabela();
     }
 
-    // ===================== Tipos de responsável =====================
     @FXML
     private void selecionarTipoResponsavel() {
         String tipo = tipoResponsavelBox.getValue();
@@ -362,7 +347,6 @@ public class AlunoJavaFX {
         }
     }
 
-    // ===================== Limpeza de campos =====================
     @FXML
     private void limparCampos() {
         limparCamposResponsavel();
@@ -418,7 +402,6 @@ public class AlunoJavaFX {
         estadoAlunoFieldUp.clear();
     }
 
-    // ===================== Util =====================
     private void atualizarTabela() {
         lista.setAll(alunoController.listarTodos());
     }
