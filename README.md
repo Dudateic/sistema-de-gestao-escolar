@@ -82,5 +82,5 @@ O projeto **Raio de Sol** demonstra a aplicação prática dos conceitos vistos 
 ---
 
 <p align="center">
-Sistema de Gestão Escolar · Projeto Acadêmico · Java + MVC
+Sistema de Gestão Escolar · Problem-Based Learning · Java + MVC
 </p>
